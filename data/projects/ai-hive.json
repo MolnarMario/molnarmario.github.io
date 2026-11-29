@@ -4,39 +4,39 @@
  "url": "https://github.com/MolnarMario/ai-hive",
  "branch": "main",
  "created": "2026-07-05",
- "pushed": "2026-11-28",
- "commits": 1004,
+ "pushed": "2026-11-29",
+ "commits": 1071,
  "firstCommit": "2026-07-05",
  "lastCommit": {
-  "sha": "574ab55",
-  "date": "2026-11-28",
-  "subject": "Merge pull request #124 from MolnarMario/rules/2026-11-28-review-gpt-6.2-sol"
+  "sha": "924577e",
+  "date": "2026-11-29",
+  "subject": "Merge pull request #128 from MolnarMario/integrate/2026-11-29-sol-review-rule"
  },
  "recent": [
   {
-   "sha": "219e1c4",
-   "date": "2026-11-28",
-   "subject": "README: 5009 checks"
+   "sha": "a3f5a17",
+   "date": "2026-11-29",
+   "subject": "README: 5112 checks"
   },
   {
-   "sha": "2e72355",
-   "date": "2026-11-28",
-   "subject": "Give the integrator the exact Sol review command and keep it over a checklist's model"
+   "sha": "b19dee5",
+   "date": "2026-11-29",
+   "subject": "Review rule names the reviewer, not Sol, so the integrator's Opus pass ends the same way"
   },
   {
-   "sha": "e96fc68",
-   "date": "2026-11-28",
-   "subject": "Pin review_model and high effort in every review gate"
+   "sha": "68cc5e4",
+   "date": "2026-11-29",
+   "subject": "0.63.1: agents judge Sol review findings instead of looping"
   },
   {
-   "sha": "8018bcd",
-   "date": "2026-11-28",
-   "subject": "Review with GPT-6.2-Sol at high effort instead of GPT-6-Luna"
+   "sha": "24feeee",
+   "date": "2026-11-29",
+   "subject": "Sol review rules: the agent judges, Sol suggests"
   },
   {
-   "sha": "80573cf",
-   "date": "2026-11-20",
-   "subject": "docs: drop the README's second logo and its caption"
+   "sha": "d7ca25a",
+   "date": "2026-11-29",
+   "subject": "Sol review rules: drop the repeat-finding sentence, the agent judges every finding"
   }
  ],
  "weeks": [
@@ -142,12 +142,12 @@
   ],
   [
    "2026-11-23",
-   5
+   72
   ]
  ],
  "facts": {
-  "pyLines": 98714,
-  "checks": 5009,
+  "pyLines": 100664,
+  "checks": 5112,
   "workers": 6
  },
  "log": {
@@ -157,6 +157,34 @@
    "url": "https://github.com/MolnarMario/ai-hive/blob/main/CHANGELOG.md"
   },
   "entries": [
+   {
+    "version": "0.63.1",
+    "date": "2026-11-29",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>Agents no longer go round and round on GPT-6.2-Sol reviews. They treat\nSol's findings as suggestions, fix the ones that matter, and mark work\nTask done once nothing left is worth fixing, listing what they skipped.</li>\n</ul>"
+   },
+   {
+    "version": "0.63.0",
+    "date": "2026-11-29",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>Codex agents can have their own lane now: tick Own lane in the New Agent\ndialog, or let the workspace's Lanes switch tick it for you.</li>\n<li>A Codex agent in a lane follows the same steps as a Claude one before it\nmarks work Task done, with the review going the other way: Claude Opus\n5.5 reviews its work at high effort, as GPT-6.2-Sol reviews Claude's.</li>\n<li>When you ship a batch that includes a Codex lane, the integrator also gets\nan Opus review of the pull request before it merges.</li>\n</ul>"
+   },
+   {
+    "version": "0.62.0",
+    "date": "2026-11-29",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>The model list for a new Codex agent now shows the models your Codex CLI\noffers (GPT-6.2-Sol, GPT-6.2-Astra and the rest), in Codex's own order,\ninstead of an outdated built-in list.</li>\n<li>A second GPT usage pill can show your ChatGPT account's other usage\nwindow (for example the weekly one), named after the window it reports.\nTurn it on or off from the usage tracker menu like the others.</li>\n</ul>"
+   },
+   {
+    "version": "0.61.0",
+    "date": "2026-11-29",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>A damaged or hand-edited session file no longer stops AI Hive from\nopening. The bad file is kept as session.json.bak, your previous save is\nrestored with a notice, and that copy is also kept as\nsession.json.1.keep so later saves can't replace it.</li>\n<li>Any error while AI Hive starts now shows a message naming the log file\nwith the details, instead of AI Hive silently not opening. A missing\nPython package comes with the pip command that installs it.</li>\n<li>If installing an update's Python packages fails or is cut off, the next\nlaunch offers to install them before it loads the new code.</li>\n<li>An update never overwrites a local file it would start tracking, even a\ngitignored one. It names the file instead.</li>\n<li>The update dialog installs exactly the version its check showed.</li>\n</ul>"
+   },
    {
     "version": "0.60.7",
     "date": "2026-11-28",
