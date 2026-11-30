@@ -4,46 +4,42 @@
  "url": "https://github.com/MolnarMario/ai-hive",
  "branch": "main",
  "created": "2026-07-05",
- "pushed": "2026-11-29",
- "commits": 1071,
+ "pushed": "2026-11-30",
+ "commits": 1200,
  "firstCommit": "2026-07-05",
  "lastCommit": {
-  "sha": "924577e",
-  "date": "2026-11-29",
-  "subject": "Merge pull request #128 from MolnarMario/integrate/2026-11-29-sol-review-rule"
+  "sha": "de91158",
+  "date": "2026-11-30",
+  "subject": "Merge pull request #135 from MolnarMario/integrate/2026-11-30-grok-models"
  },
  "recent": [
   {
-   "sha": "a3f5a17",
-   "date": "2026-11-29",
-   "subject": "README: 5112 checks"
+   "sha": "4cca5e0",
+   "date": "2026-11-30",
+   "subject": "README: 5519 checks"
   },
   {
-   "sha": "b19dee5",
-   "date": "2026-11-29",
-   "subject": "Review rule names the reviewer, not Sol, so the integrator's Opus pass ends the same way"
+   "sha": "0c8aeca",
+   "date": "2026-11-30",
+   "subject": "0.67.1 changelog: Grok model menu lists grok's models"
   },
   {
-   "sha": "68cc5e4",
-   "date": "2026-11-29",
-   "subject": "0.63.1: agents judge Sol review findings instead of looping"
+   "sha": "89ff451",
+   "date": "2026-11-30",
+   "subject": "Flag the Grok model picker ready to ship"
   },
   {
-   "sha": "24feeee",
-   "date": "2026-11-29",
-   "subject": "Sol review rules: the agent judges, Sol suggests"
+   "sha": "b63dcf9",
+   "date": "2026-11-30",
+   "subject": "Show grok's current model catalog in New Agent"
   },
   {
-   "sha": "d7ca25a",
-   "date": "2026-11-29",
-   "subject": "Sol review rules: drop the repeat-finding sentence, the agent judges every finding"
+   "sha": "fb248d0",
+   "date": "2026-11-30",
+   "subject": "README: 5509 checks"
   }
  ],
  "weeks": [
-  [
-   "2026-06-01",
-   0
-  ],
   [
    "2026-06-08",
    0
@@ -142,12 +138,16 @@
   ],
   [
    "2026-11-23",
-   72
+   160
+  ],
+  [
+   "2026-11-30",
+   41
   ]
  ],
  "facts": {
-  "pyLines": 100664,
-  "checks": 5112,
+  "pyLines": 108395,
+  "checks": 5519,
   "workers": 6
  },
  "log": {
@@ -157,6 +157,55 @@
    "url": "https://github.com/MolnarMario/ai-hive/blob/main/CHANGELOG.md"
   },
   "entries": [
+   {
+    "version": "0.67.1",
+    "date": "2026-11-30",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>The Grok model menu in New Agent now lists the models your grok offers,\nsuch as Grok 4.7, Grok 4.7 Fast, Grok 4.6 and Grok 4.5, instead of the\nold grok-build. It reads grok's own model list, so new models show up\nwithout an AI Hive update.</li>\n</ul>"
+   },
+   {
+    "version": "0.67.0",
+    "date": "2026-11-30",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>Grok usage pills show how much of your Grok plan's allowance is used\nand when it resets, the same way the Claude, Gemini and GPT pills do.\nA plan with pay-as-you-go gets a second pill for that cap.</li>\n<li>Each Grok card now keeps its own conversation, like Claude cards, so\ntwo Grok agents in one folder never swap chats. A Grok card from before\nthis update resumes its folder's latest chat once more and is pinned to\nit from then on.</li>\n<li>Grok card headers show the chat title, model, reasoning effort,\nauto-approve state and how much context is in use.</li>\n<li>Grok agents can work in their own lane: tick Own lane in the New Agent\ndialog, or use Restart in own lane. Claude Opus 5.5 reviews a Grok\nlane's work before it is marked done.</li>\n</ul>"
+   },
+   {
+    "version": "0.66.1",
+    "date": "2026-11-30",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>Gemini usage pills now follow the windows your Gemini plan reports. A\nplan with only a weekly limit shows one weekly pill instead of the same\nnumber twice, and the 5 hour pill and its menu entry appear only when\nthe plan has a 5 hour limit.</li>\n</ul>"
+   },
+   {
+    "version": "0.66.0",
+    "date": "2026-11-30",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>Gemini agents can work in their own lane like Claude and Codex agents:\ntick Own lane in the New Agent dialog, press Ctrl+Shift+T, or use\nRestart in own lane on the card. Claude Opus 5.5 reviews a Gemini lane's\nwork before it is marked Task done.</li>\n<li>Ctrl+Shift+Tab now switches to the next workspace, top to bottom, and\nwraps back to the first. Ctrl+Tab still steps through the agents.</li>\n</ul>"
+   },
+   {
+    "version": "0.65.0",
+    "date": "2026-11-30",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>The New Agent dialog's Gemini model list matches what agy offers today\n(Gemini 4 Hydrogen, Gemini 3.8 Flash and the rest). Models your signed-in\nplan doesn't include are greyed out at the bottom and say so.</li>\n<li>A Codex card's header shows the conversation's title from Codex's resume\nlist, including a name you gave it, instead of your first prompt.</li>\n<li>Copying a Codex reply joins lines that only wrapped because the card was\nnarrow, so pasted text reads as the paragraphs Codex wrote.</li>\n</ul>"
+   },
+   {
+    "version": "0.64.1",
+    "date": "2026-11-29",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>A lane chip's menu has Copy branch name, which puts the lane's branch\nname on the clipboard.</li>\n</ul>"
+   },
+   {
+    "version": "0.64.0",
+    "date": "2026-11-29",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>A workspace whose folder is missing at startup (a late drive, an offline\nshare, a renamed folder) no longer moves to your home folder. Its agents\nwait with a note saying why, and start when you start them once the\nfolder is back.</li>\n<li>An agent in a lane checks that its lane really is that lane before it\nstarts, and a missing lane folder is repaired in place.</li>\n<li>Workspace sync and lane refresh no longer overwrite your gitignored local\nfiles (editor settings and the like). They stop and name the file.</li>\n<li>Removing a lane and a failed clone never delete files that were not\ntheirs.</li>\n<li>A scheduled message that came due while the PC slept is marked missed\ninstead of being sent hours late. Only one scheduled message goes into an\nagent at a time, and it counts as sent only once its Enter went in.</li>\n<li>Two Grok cards in one folder no longer reopen the same conversation: the\nfirst resumes it and the others start fresh.\nGemini cards no longer pick up another card's conversation either.</li>\n<li>If Windows refuses to put an agent's processes under AI Hive's control,\nthe card says so instead of failing quietly.</li>\n</ul>"
+   },
    {
     "version": "0.63.1",
     "date": "2026-11-29",
