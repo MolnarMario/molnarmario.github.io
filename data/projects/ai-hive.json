@@ -4,39 +4,39 @@
  "url": "https://github.com/MolnarMario/ai-hive",
  "branch": "main",
  "created": "2026-07-05",
- "pushed": "2026-12-01",
- "commits": 1214,
+ "pushed": "2026-12-03",
+ "commits": 1245,
  "firstCommit": "2026-07-05",
  "lastCommit": {
-  "sha": "7a3025a",
-  "date": "2026-12-01",
-  "subject": "Merge pull request #136 from MolnarMario/integrate/2026-12-01-reviewers-merged-chip"
+  "sha": "ff3d44f",
+  "date": "2026-12-03",
+  "subject": "Merge pull request #138 from MolnarMario/integrate/2026-12-03-model-links-reviewers"
  },
  "recent": [
   {
-   "sha": "7648093",
-   "date": "2026-12-01",
-   "subject": "README: 5540 checks"
+   "sha": "ea1684b",
+   "date": "2026-12-03",
+   "subject": "README: 5614 checks"
   },
   {
-   "sha": "20bfd26",
-   "date": "2026-12-01",
-   "subject": "0.68.0: user-picked reviewers, merged lane chip"
+   "sha": "325953e",
+   "date": "2026-12-02",
+   "subject": "Terminal links: a path ending its row probes no folders"
   },
   {
-   "sha": "b1ab236",
-   "date": "2026-12-01",
-   "subject": "Merged lane chip: review clean"
+   "sha": "f27425b",
+   "date": "2026-12-02",
+   "subject": "README: 5612 checks"
   },
   {
-   "sha": "f2cee40",
-   "date": "2026-12-01",
-   "subject": "Merged chip tooltip names the local base and its remote"
+   "sha": "1df8374",
+   "date": "2026-12-02",
+   "subject": "New Agent: High effort follows Opus, not a hand-picked model"
   },
   {
-   "sha": "faa7b6e",
-   "date": "2026-12-01",
-   "subject": "Merged chip tooltip: name the base branch, say what git status saw"
+   "sha": "9d7c715",
+   "date": "2026-12-02",
+   "subject": "0.70.0: Opus/High default, spaced-path links, Reviewers dialog redesign"
   }
  ],
  "weeks": [
@@ -142,12 +142,12 @@
   ],
   [
    "2026-11-30",
-   55
+   86
   ]
  ],
  "facts": {
-  "pyLines": 109663,
-  "checks": 5540,
+  "pyLines": 111163,
+  "checks": 5614,
   "workers": 6
  },
  "log": {
@@ -157,6 +157,20 @@
    "url": "https://github.com/MolnarMario/ai-hive/blob/main/CHANGELOG.md"
   },
   "entries": [
+   {
+    "version": "0.70.0",
+    "date": "2026-12-02",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>New Agent now starts Claude on Opus 5.5 at High effort instead of the\nCLI's default. Default is still one pick away, a resumed conversation\nkeeps the model it was saved with, and Ctrl+Shift+T repeats your pick.</li>\n<li>A file path with spaces in it (an absolute path, or one like\n\"docs/My Notes.md\") is now one clickable link in a card, and clicking\nanywhere on it opens the whole path.</li>\n<li>The Reviewers dialog is easier to read: each list has its own panel\nwith column labels, a card picks between the workspace's list and its\nown with two options, and a locked list looks grayed out. Long lists\nscroll so Save stays on screen, and the mouse wheel scrolls the dialog\ninstead of changing a picker you didn't click.</li>\n</ul>"
+   },
+   {
+    "version": "0.69.0",
+    "date": "2026-12-02",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>Several agents can now work in one lane. In New Agent, pick an existing\nlane under Share lane, or on a card without a lane click Restart in\nanother agent's lane. They commit, review and mark Task done there as\nusual, the lane counts once everywhere, and it is removed only when the\nlast of its agents closes. The integrator's lane is never shared.</li>\n</ul>"
+   },
    {
     "version": "0.68.0",
     "date": "2026-12-01",
