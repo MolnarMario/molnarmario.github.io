@@ -44,9 +44,9 @@
           title: 'See every agent at once',
           story: 'Before AI Hive, most of my day was alt-tab. I cycled through terminal windows just to find the one agent that had stopped to ask me something, while the others sat idle waiting for the same check. Now they all fit on one screen, and the screen tells me where to look.',
           points: [
-            ['One grid, real terminals.', 'Every card is a real Windows console running Claude Code, Codex, Gemini, Grok or a plain shell, so each tool behaves exactly as it does on its own. Projects sit in the sidebar as workspaces.'],
+            ['One grid, real terminals.', 'Every card is a real Windows console running Claude Code, Codex, Gemini, Grok, Muse Code or a plain shell, so each tool behaves exactly as it does on its own. Projects sit in the sidebar as workspaces.'],
             ['A status light for every project.', 'The sidebar badge pulses amber while an agent works, stays green when they\'re idle, turns red on a crash and goes grey when nothing runs. The taskbar icon counts the busy ones.'],
-            ['A "?" and a chime when an agent needs you.', 'You hear it from another window, and the waiting card is marked, so a question never sits unanswered for an hour.'],
+            ['A "?" and a chime when an agent needs you.', 'You hear it from another window, and the waiting card is marked, so a question never sits unanswered for an hour. `Ctrl+Shift+J` jumps to the next agent that needs you, in any workspace.'],
             ['Each card says what it\'s doing.', 'The header shows the conversation title, the model, effort and mode, and how full the context window is. It follows `/model` and `/effort` changes live.']
           ]
         },
@@ -56,16 +56,18 @@
           points: [
             ['Every agent returns to its own conversation.', 'Each card is pinned to its chat and resumes it at launch, and it keeps track through `/clear` and compaction.'],
             ['Whatever was running starts again.', 'Agents that were mid-task come back with their conversation on screen, not a blank card.'],
-            ['Saves you can\'t break.', 'Every change is saved at once, atomically, with a backup. Only one copy of the app can run, so two can never overwrite the same session.']
+            ['Saves you can\'t break.', 'Every change is saved at once, atomically, with a backup. Only one copy of the app can run, so two can never overwrite the same session. A damaged session file is set aside and your previous save comes back.'],
+            ['A missing folder doesn\'t scramble anything.', 'If a project\'s drive or share isn\'t there at launch, its agents wait with a note saying why and start once it\'s back. Syncs and lane clean-ups never touch files that aren\'t theirs.']
           ]
         },
         {
           title: 'Run agents in parallel without collisions',
           story: 'More agents only help if they stay out of each other\'s way. Two of them editing the same file is how you lose an afternoon. So each agent can work in its own lane, and the app warns you long before a merge goes wrong.',
           points: [
-            ['Each agent gets its own lane.', 'A lane is a separate git worktree and branch, so agents can\'t overwrite each other\'s files. Switch it on per workspace.'],
-            ['Collisions show up before they hurt.', 'A chip on each card shows its branch and changes. It turns amber when two lanes touch the same file and red when they would conflict, and the agent is warned too.'],
-            ['One click to ship.', 'Finished lanes turn green. Click Ship finished lanes, and an integrator agent merges them, runs the tests, gets a code review, fixes what it finds and merges one pull request. Nothing ships until you click.'],
+            ['Each agent gets its own lane.', 'A lane is a separate git worktree and branch, so agents can\'t overwrite each other\'s files. Switch it on per workspace. Claude, Codex, Gemini, Grok and Muse agents can all have one, and several agents can share a lane when they work on the same thing.'],
+            ['Collisions show up before they hurt.', 'A chip on each card shows its branch and changes. It turns amber when two lanes touch the same file and red when they would conflict, and the agent is warned too. Once the work has shipped, it says "merged".'],
+            ['Every lane gets a review.', 'Before a lane marks its work Task done, a second AI reviews it, GPT-6.2-Sol at high effort unless you pick your own reviewers for the workspace or for one agent. AI Hive then confirms the review covered exactly the flagged files. If it can\'t, the lane gets a question mark and waits.'],
+            ['One click to ship, or none.', 'Finished lanes turn green. Click Ship finished lanes, and an integrator agent merges them, runs the tests, gets a code review, fixes what it finds and merges one pull request. Or turn on Auto-ship, hand out tasks and walk away: once the lanes are done and stay done for a minute, the integrator ships them. It\'s off until you turn it on.'],
             ['A shared board.', 'Agents post what they\'re working on to a board they can all read, so they split the work instead of doing it twice.']
           ]
         },
@@ -73,9 +75,11 @@
           title: 'It keeps working while you sleep',
           story: 'Usage limits used to end my evenings. I\'d hit one at 11 p.m., and the work sat there until I typed "continue" the next morning. Now a limit is just a pause.',
           points: [
-            ['Your budget, always in view.', 'Pills in the top bar show Claude\'s 5-hour and 7-day usage, Codex and Gemini, with the time each one resets. They turn red at 85%.'],
-            ['Auto-continue after a limit.', 'When the limit resets, each stopped agent picks up on its own. It checks your usage first, so it doesn\'t walk straight into the same wall.'],
+            ['Your budget, always in view.', 'Pills in the top bar show Claude\'s 5-hour and 7-day usage, Codex, Gemini, Grok and Muse, with the time each one resets. They turn red at 85%, and shrink to a compact form on a small screen.'],
+            ['A second login when one runs dry.', 'Add more than one account per AI and see each login\'s plan and usage. When an agent runs out, AI Hive offers to move it to a login that still has room, with the same model, and it carries on in its own conversation. It can move back by itself once its own limit resets.'],
+            ['Auto-continue after a limit.', 'When the limit resets, each stopped agent picks up on its own. It checks your usage first, so it doesn\'t walk straight into the same wall. A code review cut off by a limit runs again too.'],
             ['Scheduled messages.', 'Queue a prompt to send later, for example right after a reset.'],
+            ['Pick it up from your phone.', 'Remote control hands a Claude or Gemini conversation to your phone or browser while the card keeps running at home.'],
             ['An awake PC and free memory.', 'One switch stops Windows from sleeping while agents work. Idle agents go to sleep instead and hand their memory back, then wake in the same conversation with a click.']
           ]
         },
@@ -84,7 +88,7 @@
           story: 'Once you run ten agents, finding things becomes the job. These are the parts I use all day without thinking about them.',
           points: [
             ['Search and history.', '`Ctrl+F` searches an agent\'s whole conversation. The event log (`Ctrl+Shift+L`) shows what every agent did, and can filter to only what needs you.'],
-            ['Keyboard first.', '`Ctrl+T` opens a new agent, `Ctrl+Tab` moves between them, `Ctrl+Up` maximizes one and `F11` hides everything but the grid.'],
+            ['Keyboard first.', '`Ctrl+T` opens a new agent, `Ctrl+Tab` moves between them, `Ctrl+Shift+Tab` between workspaces, `Ctrl+Up` maximizes one and `F11` hides everything but the grid.'],
             ['Layouts that fit.', 'Auto tiling, or any grid from 1×1 to 4×3. Drag cards to reorder them. Changing the layout never restarts an agent.'],
             ['See the code.', '`Ctrl+click` a path or link in a reply to open it. The file explorer and the Agent/File Map show which agent touched which file.'],
             ['Every computer in sync.', 'One click brings every workspace up to date with GitHub, so you can switch machines without asking each agent to pull.']
@@ -103,7 +107,7 @@
       start: {
         intro: 'AI Hive is a Windows app written in Python. If you already use a coding agent in the terminal, setup takes about five minutes.',
         steps: [
-          ['Check the basics.', 'Windows 11, Python 3, Git, and at least one agent CLI you\'re signed in to: Claude Code, Codex or Gemini.'],
+          ['Check the basics.', 'Windows 11, Python 3, Git, and at least one agent CLI you\'re signed in to: Claude Code, Codex, Gemini, Grok or Muse Code.'],
           ['Get the code.', '`git clone https://github.com/MolnarMario/ai-hive`'],
           ['Install it once.', 'In the new folder, run `python -m venv .venv` and then `.venv\\Scripts\\python.exe -m pip install -r requirements.txt`.'],
           ['Launch it.', 'Double-click `AI Hive.bat`. From then on, the app updates itself from GitHub.'],
@@ -116,7 +120,7 @@
           ['Session data is never only in memory.', 'Adding or removing an agent saves at once, saves are atomic (a temp file, then a rename) and a failed load keeps the old file as a backup instead of deleting it. Each rule has a regression test, and the README traces several of them to sessions where agents were lost.'],
           ['One copy at a time, enforced by Windows.', 'A named mutex refuses a second launch, so two copies can never overwrite each other\'s session file.'],
           ['Closing a card kills everything it started.', 'Each card\'s processes run in a Windows Job Object, so a shell\'s grandchildren die with it, even if the app itself crashes.'],
-          ['You decide when work ships.', 'Early versions merged finished lanes as soon as an agent flagged them. Now a lane only marks its work done, and nothing merges until you click Ship. A GPT-6-Luna review has to come back clean first.']
+          ['You decide when work ships.', 'Early versions merged finished lanes as soon as an agent flagged them. Now a lane only marks its work done after a code review, and AI Hive checks that review before the lane counts. Nothing merges until you click Ship, or until you turn on Auto-ship yourself.']
         ],
         testing: 'A smoke suite of {checks} checks drives the real app headlessly, with real child processes, in up to {workers|word} parallel workers. One end-to-end test talks to a live Claude Code agent, closes the app, reopens it and checks that the same conversation comes back on the same card, which is exactly where data used to get lost.',
         status: 'In daily use. I run all my projects from it, this site included, and new versions ship several times a week.'
