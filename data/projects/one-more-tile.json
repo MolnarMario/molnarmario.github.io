@@ -4,15 +4,20 @@
  "url": "https://github.com/MolnarMario/one-more-tile",
  "branch": "master",
  "created": "2026-06-13",
- "pushed": "2026-11-25",
- "commits": 125,
+ "pushed": "2026-12-04",
+ "commits": 127,
  "firstCommit": "2026-06-13",
  "lastCommit": {
-  "sha": "c91f0b5",
-  "date": "2026-11-25",
-  "subject": "Rewrite the README for new users (#27)"
+  "sha": "ce12b8b",
+  "date": "2026-12-04",
+  "subject": "Merge pull request #28 from MolnarMario/feature/days-gone-by"
  },
  "recent": [
+  {
+   "sha": "46444f0",
+   "date": "2026-12-04",
+   "subject": "Add Days Gone By, a private canvas behind an access code (v0.35.0)"
+  },
   {
    "sha": "c91f0b5",
    "date": "2026-11-25",
@@ -32,11 +37,6 @@
    "sha": "7c0e2f5",
    "date": "2026-11-10",
    "subject": "Fix white bar above map-card thumbnails"
-  },
-  {
-   "sha": "ca8f68b",
-   "date": "2026-11-10",
-   "subject": "Add new map: Silver Steel ⚔️ (v0.34.0) (#25)"
   }
  ],
  "weeks": [
@@ -142,7 +142,7 @@
   ],
   [
    "2026-11-30",
-   0
+   2
   ]
  ],
  "facts": {
@@ -155,6 +155,13 @@
    "url": "https://github.com/MolnarMario/one-more-tile/blob/master/RELEASE-NOTES.md"
   },
   "entries": [
+   {
+    "version": "0.35.0",
+    "date": "2026-12-04",
+    "dated": "heading",
+    "title": "Days Gone By",
+    "html": "<ul>\n<li>A new canvas, <strong>Days Gone By</strong>. It's private: its card shows a padlock, and it\nopens only with its access code. Tick \"Remember on this device\" to only enter it once.</li>\n<li>Friends you share it with, or play it with online, need the access code too.</li>\n</ul>"
+   },
    {
     "version": "0.34.1",
     "date": "2026-11-10",
