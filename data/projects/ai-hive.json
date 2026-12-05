@@ -4,39 +4,39 @@
  "url": "https://github.com/MolnarMario/ai-hive",
  "branch": "main",
  "created": "2026-07-05",
- "pushed": "2026-12-04",
- "commits": 1324,
+ "pushed": "2026-12-05",
+ "commits": 1415,
  "firstCommit": "2026-07-05",
  "lastCommit": {
-  "sha": "6773b2f",
-  "date": "2026-12-04",
-  "subject": "Merge pull request #140 from MolnarMario/integrate/2026-12-04-accounts-grok-muse"
+  "sha": "36e6f42",
+  "date": "2026-12-05",
+  "subject": "Merge pull request #146 from MolnarMario/integrate/2026-12-05-ui-polish-agy"
  },
  "recent": [
   {
-   "sha": "87be762",
-   "date": "2026-12-04",
-   "subject": "README: 5981 checks"
+   "sha": "a3d92fa",
+   "date": "2026-12-05",
+   "subject": "README: 6220 checks"
   },
   {
-   "sha": "f859417",
-   "date": "2026-12-04",
-   "subject": "e2e: answer Claude Code 2.1.336's renamed --add-dir dialog"
+   "sha": "f68f2dc",
+   "date": "2026-12-05",
+   "subject": "Integration code-review fixes: agy notice on Restart, tray names"
   },
   {
-   "sha": "b1fb84a",
-   "date": "2026-12-04",
-   "subject": "Integration review: startup limit recovery picks each login's newest window"
+   "sha": "3be3e9d",
+   "date": "2026-12-05",
+   "subject": "Bump to 0.75.0: agy-only Gemini, usage ring number, tray icons, header padding"
   },
   {
-   "sha": "f5d5083",
-   "date": "2026-12-04",
-   "subject": "Version 0.72.0: accounts and integrations, Grok sign-in renewal, Muse lock owners"
+   "sha": "1b0cd76",
+   "date": "2026-12-05",
+   "subject": "Gemini agy-only: review clean"
   },
   {
-   "sha": "99751a0",
-   "date": "2026-12-03",
-   "subject": "Muse cards pin their own session by lock owner: review clean"
+   "sha": "1c802d2",
+   "date": "2026-12-05",
+   "subject": "Gemini runs only on agy: drop the npm gemini fallback"
   }
  ],
  "weeks": [
@@ -142,12 +142,12 @@
   ],
   [
    "2026-11-30",
-   165
+   256
   ]
  ],
  "facts": {
-  "pyLines": 118862,
-  "checks": 5981,
+  "pyLines": 123995,
+  "checks": 6220,
   "workers": 6
  },
  "log": {
@@ -157,6 +157,41 @@
    "url": "https://github.com/MolnarMario/ai-hive/blob/main/CHANGELOG.md"
   },
   "entries": [
+   {
+    "version": "0.75.0",
+    "date": "2026-12-05",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>Gemini agents run only on Google's Antigravity CLI (agy). An agent no\nlonger launches the old npm <code>gemini</code> CLI by mistake when agy is off the\nPATH, and New Agent shows how to install agy when it is missing.</li>\n<li>The percent inside a compact usage ring is bigger and easier to read.</li>\n<li>The icons in a card's hover tray now match the Options panel's icons.</li>\n<li>A narrow workspace header trims button padding before it drops labels,\nand the folder, terminal and trash icons beside the path are larger.</li>\n</ul>"
+   },
+   {
+    "version": "0.74.2",
+    "date": "2026-12-05",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>The install guide in the README now works on a brand-new Windows PC when an agent follows it: it handles the Microsoft Store Python stub and a stale PATH, warns about the large download, and includes a desktop shortcut with the AI Hive icon.</li>\n</ul>"
+   },
+   {
+    "version": "0.74.1",
+    "date": "2026-12-04",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>The Muse usage pill keeps showing the weekly number after Muse's short\nwindow rolls over, instead of dropping to 0% until your next prompt.\nIts tooltip says when that number was read, and the Accounts dialog\nmarks it as the last known reading.</li>\n</ul>"
+   },
+   {
+    "version": "0.74.0",
+    "date": "2026-12-04",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>An agent that runs out of usage now moves by itself to another login\nof the same AI that still has room, with the same model (or the\nstrongest that login offers) and the same effort, then carries on. The\ncard says where it went and why. It never moves while you are typing in\nthe card. Turn it off in Accounts and integrations to be asked first.\nRetrying a review that ran out of usage on another login is now on by\ndefault.</li>\n<li>The Accounts dialog is redesigned: each AI has its own panel with Add\naccount in its header, usage turns yellow at 75% and red at 90%, and\nthe buttons name the account they act on and only show when they\napply.</li>\n<li>The Options panel's switches all lead with the same kind of icon,\ninstead of a mix of colour emoji and thin symbols.</li>\n<li>New Agent's OK works right away after AI Hive starts, without waiting\nfor the conversation list to load.</li>\n</ul>"
+   },
+   {
+    "version": "0.73.0",
+    "date": "2026-12-04",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>When an agent runs out of usage, AI Hive offers to move it to another\nlogin of the same AI that still has room, with the same model or the\nstrongest one that login offers. It carries on in its own conversation.\nCodex cut-offs are now caught too, with the hourglass and\nauto-continue. In Accounts and integrations you can have it move back\nby itself once its own login resets, and have a review that ran out of\nusage try the AI's other logins.</li>\n<li>A lane's Task done is now checked: AI Hive confirms a finished review\nsaw exactly the flagged files against the lane's base. A flag it can't\nconfirm shows a check mark with a question mark, says why in its\ntooltip, and holds Auto-ship.</li>\n<li>Muse agents can work in a lane of their own, with the lane rules\nwaiting for them in the lane.</li>\n<li>Ctrl+Shift+J jumps to the next agent that needs you, in any\nworkspace. Press it again for the one after that.</li>\n</ul>"
+   },
    {
     "version": "0.72.0",
     "date": "2026-12-04",
