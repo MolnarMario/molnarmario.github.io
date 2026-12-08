@@ -4,39 +4,39 @@
  "url": "https://github.com/MolnarMario/ai-hive",
  "branch": "main",
  "created": "2026-07-05",
- "pushed": "2026-12-05",
- "commits": 1415,
+ "pushed": "2026-12-08",
+ "commits": 1445,
  "firstCommit": "2026-07-05",
  "lastCommit": {
-  "sha": "36e6f42",
-  "date": "2026-12-05",
-  "subject": "Merge pull request #146 from MolnarMario/integrate/2026-12-05-ui-polish-agy"
+  "sha": "0cf8812",
+  "date": "2026-12-08",
+  "subject": "Merge pull request #147 from MolnarMario/integrate/2026-12-08-accounts-terminal-perf"
  },
  "recent": [
   {
-   "sha": "a3d92fa",
-   "date": "2026-12-05",
-   "subject": "README: 6220 checks"
+   "sha": "f24906e",
+   "date": "2026-12-08",
+   "subject": "README: 6333 checks"
   },
   {
-   "sha": "f68f2dc",
-   "date": "2026-12-05",
-   "subject": "Integration code-review fixes: agy notice on Restart, tray names"
+   "sha": "0731645",
+   "date": "2026-12-08",
+   "subject": "Integration code-review fixes: admin terminal route, link probe, perf"
   },
   {
-   "sha": "3be3e9d",
-   "date": "2026-12-05",
-   "subject": "Bump to 0.75.0: agy-only Gemini, usage ring number, tray icons, header padding"
+   "sha": "937f7ff",
+   "date": "2026-12-08",
+   "subject": "Bump to 0.76.0: plain terminals, pill login pick, wrapped links, link probe, perf sections"
   },
   {
-   "sha": "1b0cd76",
-   "date": "2026-12-05",
-   "subject": "Gemini agy-only: review clean"
+   "sha": "0a5e5d9",
+   "date": "2026-12-08",
+   "subject": "Link check off the GUI thread: reviewed"
   },
   {
-   "sha": "1c802d2",
-   "date": "2026-12-05",
-   "subject": "Gemini runs only on agy: drop the npm gemini fallback"
+   "sha": "ac9eae0",
+   "date": "2026-12-08",
+   "subject": "Link probe: keep polling while a stuck stat is still running"
   }
  ],
  "weeks": [
@@ -138,16 +138,16 @@
   ],
   [
    "2026-11-30",
-   256
+   258
   ],
   [
    "2026-12-07",
-   0
+   28
   ]
  ],
  "facts": {
-  "pyLines": 123995,
-  "checks": 6220,
+  "pyLines": 126585,
+  "checks": 6333,
   "workers": 6
  },
  "log": {
@@ -157,6 +157,13 @@
    "url": "https://github.com/MolnarMario/ai-hive/blob/main/CHANGELOG.md"
   },
   "entries": [
+   {
+    "version": "0.76.0",
+    "date": "2026-12-08",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>New Agent can open a plain terminal: Terminal opens your own PowerShell,\nprofile and all, as a card in the workspace, and Terminal (Admin) opens\nan elevated one through gsudo or Windows sudo.</li>\n<li>Right-click a usage pill to pick which login new agents of that AI start\non, with each login's usage beside it. Running agents stay where they\nare.</li>\n<li>A file path or link that wraps onto the next row in a narrow card stays\nclickable: both rows underline, and a Ctrl+click on either row opens the\nwhole link.</li>\n<li>A path on a sleeping network drive no longer freezes the window while\nAI Hive checks whether it is a link. The check runs in the background\nand the path underlines once the answer arrives.</li>\n<li>Slow moments in session.log now name what the app was busy with, and\ntools/perf_summary.py sums them up, so freezes are easier to track down.</li>\n</ul>"
+   },
    {
     "version": "0.75.0",
     "date": "2026-12-05",
