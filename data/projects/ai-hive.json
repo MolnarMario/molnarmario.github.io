@@ -4,39 +4,39 @@
  "url": "https://github.com/MolnarMario/ai-hive",
  "branch": "main",
  "created": "2026-07-05",
- "pushed": "2026-12-08",
- "commits": 1445,
+ "pushed": "2026-12-09",
+ "commits": 1452,
  "firstCommit": "2026-07-05",
  "lastCommit": {
-  "sha": "0cf8812",
-  "date": "2026-12-08",
-  "subject": "Merge pull request #147 from MolnarMario/integrate/2026-12-08-accounts-terminal-perf"
+  "sha": "b2eb887",
+  "date": "2026-12-09",
+  "subject": "Merge pull request #148 from MolnarMario/integrate/2026-12-09-picked-login"
  },
  "recent": [
   {
-   "sha": "f24906e",
-   "date": "2026-12-08",
-   "subject": "README: 6333 checks"
+   "sha": "92e9be4",
+   "date": "2026-12-09",
+   "subject": "README: 6350 checks"
   },
   {
-   "sha": "0731645",
-   "date": "2026-12-08",
-   "subject": "Integration code-review fixes: admin terminal route, link probe, perf"
+   "sha": "09ab8cd",
+   "date": "2026-12-09",
+   "subject": "Integration code-review fixes: picked login reading, absent pill, review model"
   },
   {
-   "sha": "937f7ff",
-   "date": "2026-12-08",
-   "subject": "Bump to 0.76.0: plain terminals, pill login pick, wrapped links, link probe, perf sections"
+   "sha": "072e583",
+   "date": "2026-12-09",
+   "subject": "Bump to 0.76.1: the picked login follows pill, reviews and model lists"
   },
   {
-   "sha": "0a5e5d9",
-   "date": "2026-12-08",
-   "subject": "Link check off the GUI thread: reviewed"
+   "sha": "f4dc169",
+   "date": "2026-12-09",
+   "subject": "Picked login follows pill, reviews and model lists: reviewed"
   },
   {
-   "sha": "ac9eae0",
-   "date": "2026-12-08",
-   "subject": "Link probe: keep polling while a stuck stat is still running"
+   "sha": "7184fab",
+   "date": "2026-12-09",
+   "subject": "Usage pill, reviews and model lists follow the picked login"
   }
  ],
  "weeks": [
@@ -142,12 +142,12 @@
   ],
   [
    "2026-12-07",
-   28
+   35
   ]
  ],
  "facts": {
-  "pyLines": 126585,
-  "checks": 6333,
+  "pyLines": 127090,
+  "checks": 6350,
   "workers": 6
  },
  "log": {
@@ -157,6 +157,13 @@
    "url": "https://github.com/MolnarMario/ai-hive/blob/main/CHANGELOG.md"
   },
   "entries": [
+   {
+    "version": "0.76.1",
+    "date": "2026-12-09",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>Picking another login on a usage pill now moves everything that reads\nit: the pill shows that login's usage, reviews by that AI (Claude or\nCodex) run on it, and the model lists in New Agent and Reviewers show\nwhat its plan offers.</li>\n</ul>"
+   },
    {
     "version": "0.76.0",
     "date": "2026-12-08",
