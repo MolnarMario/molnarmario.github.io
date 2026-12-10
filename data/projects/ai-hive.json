@@ -4,39 +4,39 @@
  "url": "https://github.com/MolnarMario/ai-hive",
  "branch": "main",
  "created": "2026-07-05",
- "pushed": "2026-12-09",
- "commits": 1452,
+ "pushed": "2026-12-10",
+ "commits": 1542,
  "firstCommit": "2026-07-05",
  "lastCommit": {
-  "sha": "b2eb887",
-  "date": "2026-12-09",
-  "subject": "Merge pull request #148 from MolnarMario/integrate/2026-12-09-picked-login"
+  "sha": "7a8673c",
+  "date": "2026-12-10",
+  "subject": "Merge pull request #157 from MolnarMario/integrate/2026-12-10-test-revamp"
  },
  "recent": [
   {
-   "sha": "92e9be4",
-   "date": "2026-12-09",
-   "subject": "README: 6350 checks"
+   "sha": "c02d309",
+   "date": "2026-12-10",
+   "subject": "Review fixes: lane-prompt boundary check, sandbox path containment, spec commands"
   },
   {
-   "sha": "09ab8cd",
-   "date": "2026-12-09",
-   "subject": "Integration code-review fixes: picked login reading, absent pill, review model"
+   "sha": "f36416e",
+   "date": "2026-12-10",
+   "subject": "README: 6517 checks"
   },
   {
-   "sha": "072e583",
-   "date": "2026-12-09",
-   "subject": "Bump to 0.76.1: the picked login follows pill, reviews and model lists"
+   "sha": "690ce2c",
+   "date": "2026-12-10",
+   "subject": "Bump to 0.79.4"
   },
   {
-   "sha": "f4dc169",
-   "date": "2026-12-09",
-   "subject": "Picked login follows pill, reviews and model lists: reviewed"
+   "sha": "f98823a",
+   "date": "2026-12-10",
+   "subject": "Test suite revamp: spec and tickets reviewed"
   },
   {
-   "sha": "7184fab",
-   "date": "2026-12-09",
-   "subject": "Usage pill, reviews and model lists follow the picked login"
+   "sha": "89ce4d5",
+   "date": "2026-12-10",
+   "subject": "Test suite revamp: spec and one ticket per test-file group"
   }
  ],
  "weeks": [
@@ -142,13 +142,13 @@
   ],
   [
    "2026-12-07",
-   35
+   125
   ]
  ],
  "facts": {
-  "pyLines": 127090,
-  "checks": 6350,
-  "workers": 6
+  "pyLines": 131834,
+  "checks": 6517,
+  "workers": 8
  },
  "log": {
   "source": {
@@ -157,6 +157,69 @@
    "url": "https://github.com/MolnarMario/ai-hive/blob/main/CHANGELOG.md"
   },
   "entries": [
+   {
+    "version": "0.79.4",
+    "date": "2026-12-10",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>No change you will notice in the app: AI Hive's own test suite was tidied,\nwith fewer, broader checks that cover the same behavior.</li>\n</ul>"
+   },
+   {
+    "version": "0.79.3",
+    "date": "2026-12-10",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>Lane chips refresh with fewer git calls per lane, so a workspace with\nmany lanes puts less load on the machine while AI Hive watches them.</li>\n</ul>"
+   },
+   {
+    "version": "0.79.2",
+    "date": "2026-12-10",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>A program that floods its card with unusual color codes no longer\nleaves AI Hive holding extra memory after the card closes.</li>\n</ul>"
+   },
+   {
+    "version": "0.79.1",
+    "date": "2026-12-10",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>Agent cards keep up with busy terminals: output is processed about\ntwice as fast, so long Claude replies and big redraws no longer freeze\nthe window for a moment.</li>\n</ul>"
+   },
+   {
+    "version": "0.79.0",
+    "date": "2026-12-10",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>Accounts and integrations shows each login as a card with its plan and\na meter per usage window, in the colour of that AI's usage pill, with a\nmark for an even pace and the time until it resets. Its Show usage left\nis the same switch as the one in Options.</li>\n<li>New Token usage window, from Accounts and integrations: reads Claude\nCode's and Codex's own transcripts for the last 7, 30 or 90 days and\nshows a daily chart of cost or tokens, the tokens processed, cached and\nwritten, and a breakdown by model, effort or day, with what it would\ncost at API list prices.</li>\n</ul>"
+   },
+   {
+    "version": "0.78.0",
+    "date": "2026-12-10",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>A lane chip's menu has View changes: what the lane changed, file by\nfile, as a diff, its commits first and then anything not committed yet.</li>\n<li>A merged lane's chip is now purple, so it no longer looks like a done\nlane's green.</li>\n</ul>"
+   },
+   {
+    "version": "0.77.0",
+    "date": "2026-12-10",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>New Agent and Reviewers grey out the models a login's plan does not\noffer (Codex's per-plan list, Fable on Claude Pro, Gemini's list), so\nyou can no longer pick a model that would fail to start.</li>\n<li>Each type in New Agent's Type list shows its provider's icon.</li>\n</ul>"
+   },
+   {
+    "version": "0.76.3",
+    "date": "2026-12-10",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>A Muse agent in its own lane now follows the project's CLAUDE.md too.\nMuse reads only the lane rules file AI Hive writes, so AI Hive copies\nthe project rules into it, fresh each time it writes the file.</li>\n</ul>"
+   },
+   {
+    "version": "0.76.2",
+    "date": "2026-12-09",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>A Grok week you have not used yet shows 0% with its reset time,\ninstead of an unread pill.</li>\n<li>The usage of an AI you have no agent of, in any workspace, and no lane\nreviewer on, is checked every 30 minutes instead of every 6. Its pill is\nstill read at launch, and retried every 6 minutes until it reads.</li>\n<li>Reviews on a Codex login whose sandbox was never set up (each extra\nlogin needs it once) run on the agent's own login instead, and the\nreview says how to set that login up. Before, every command the\nreviewer tried failed and the review still counted.</li>\n</ul>"
+   },
    {
     "version": "0.76.1",
     "date": "2026-12-09",
