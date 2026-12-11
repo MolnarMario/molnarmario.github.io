@@ -4,39 +4,39 @@
  "url": "https://github.com/MolnarMario/ai-hive",
  "branch": "main",
  "created": "2026-07-05",
- "pushed": "2026-12-10",
- "commits": 1542,
+ "pushed": "2026-12-11",
+ "commits": 1633,
  "firstCommit": "2026-07-05",
  "lastCommit": {
-  "sha": "7a8673c",
-  "date": "2026-12-10",
-  "subject": "Merge pull request #157 from MolnarMario/integrate/2026-12-10-test-revamp"
+  "sha": "4eaa297",
+  "date": "2026-12-11",
+  "subject": "Merge pull request #160 from MolnarMario/integrate/2026-12-11-loading-notices"
  },
  "recent": [
   {
-   "sha": "c02d309",
-   "date": "2026-12-10",
-   "subject": "Review fixes: lane-prompt boundary check, sandbox path containment, spec commands"
+   "sha": "04a9c5d",
+   "date": "2026-12-11",
+   "subject": "README: 6489 checks"
   },
   {
-   "sha": "f36416e",
-   "date": "2026-12-10",
-   "subject": "README: 6517 checks"
+   "sha": "102294c",
+   "date": "2026-12-11",
+   "subject": "Accounts loading notice stays up between the pill readings and the usage read"
   },
   {
-   "sha": "690ce2c",
-   "date": "2026-12-10",
-   "subject": "Bump to 0.79.4"
+   "sha": "f979249",
+   "date": "2026-12-11",
+   "subject": "README: 6487 checks"
   },
   {
-   "sha": "f98823a",
-   "date": "2026-12-10",
-   "subject": "Test suite revamp: spec and tickets reviewed"
+   "sha": "8adfa6c",
+   "date": "2026-12-11",
+   "subject": "Bump to 0.80.0: loading notices for Token usage and Accounts"
   },
   {
-   "sha": "89ce4d5",
-   "date": "2026-12-10",
-   "subject": "Test suite revamp: spec and one ticket per test-file group"
+   "sha": "2be20c2",
+   "date": "2026-12-11",
+   "subject": "Loading notices: review clean"
   }
  ],
  "weeks": [
@@ -142,12 +142,12 @@
   ],
   [
    "2026-12-07",
-   125
+   216
   ]
  ],
  "facts": {
-  "pyLines": 131834,
-  "checks": 6517,
+  "pyLines": 133097,
+  "checks": 6489,
   "workers": 8
  },
  "log": {
@@ -157,6 +157,27 @@
    "url": "https://github.com/MolnarMario/ai-hive/blob/main/CHANGELOG.md"
   },
   "entries": [
+   {
+    "version": "0.80.0",
+    "date": "2026-12-11",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>Token usage says it is reading your transcripts while it counts, with a\nmoving bar, instead of showing zeros until the numbers arrive. If the\nread fails, the page says so and Refresh tries again.</li>\n<li>Accounts and Integrations shows a \"Checking your logins and usage\"\nnotice while it asks each provider, so a window still waiting no longer\nlooks empty. The name is now written with a capital I everywhere.</li>\n</ul>"
+   },
+   {
+    "version": "0.79.6",
+    "date": "2026-12-11",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>A card shows its agent has stopped as soon as it exits or you kill it,\ninstead of up to several seconds later.</li>\n</ul>"
+   },
+   {
+    "version": "0.79.5",
+    "date": "2026-12-11",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>No change you will notice in the app: the rest of AI Hive's test suite\nwas tidied area by area, with checks that drive the app the way you do.</li>\n</ul>"
+   },
    {
     "version": "0.79.4",
     "date": "2026-12-10",
