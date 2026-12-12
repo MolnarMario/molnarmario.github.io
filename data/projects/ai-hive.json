@@ -4,39 +4,39 @@
  "url": "https://github.com/MolnarMario/ai-hive",
  "branch": "main",
  "created": "2026-07-05",
- "pushed": "2026-12-11",
- "commits": 1633,
+ "pushed": "2026-12-12",
+ "commits": 1639,
  "firstCommit": "2026-07-05",
  "lastCommit": {
-  "sha": "4eaa297",
-  "date": "2026-12-11",
-  "subject": "Merge pull request #160 from MolnarMario/integrate/2026-12-11-loading-notices"
+  "sha": "b692208",
+  "date": "2026-12-12",
+  "subject": "Merge pull request #161 from MolnarMario/integrate/2026-12-12-merged-lane-next-round"
  },
  "recent": [
+  {
+   "sha": "bddf759",
+   "date": "2026-12-12",
+   "subject": "README: 6495 checks"
+  },
+  {
+   "sha": "380d7d1",
+   "date": "2026-12-12",
+   "subject": "Bump to 0.80.1: merged lane's next round regression test"
+  },
+  {
+   "sha": "251da35",
+   "date": "2026-12-12",
+   "subject": "Merged lane's next round: regression test reviewed clean"
+  },
+  {
+   "sha": "4b71050",
+   "date": "2026-12-12",
+   "subject": "Test: a merged lane's next round of work ships through the usual steps"
+  },
   {
    "sha": "04a9c5d",
    "date": "2026-12-11",
    "subject": "README: 6489 checks"
-  },
-  {
-   "sha": "102294c",
-   "date": "2026-12-11",
-   "subject": "Accounts loading notice stays up between the pill readings and the usage read"
-  },
-  {
-   "sha": "f979249",
-   "date": "2026-12-11",
-   "subject": "README: 6487 checks"
-  },
-  {
-   "sha": "8adfa6c",
-   "date": "2026-12-11",
-   "subject": "Bump to 0.80.0: loading notices for Token usage and Accounts"
-  },
-  {
-   "sha": "2be20c2",
-   "date": "2026-12-11",
-   "subject": "Loading notices: review clean"
   }
  ],
  "weeks": [
@@ -142,12 +142,12 @@
   ],
   [
    "2026-12-07",
-   216
+   222
   ]
  ],
  "facts": {
-  "pyLines": 133097,
-  "checks": 6489,
+  "pyLines": 133150,
+  "checks": 6495,
   "workers": 8
  },
  "log": {
@@ -157,6 +157,13 @@
    "url": "https://github.com/MolnarMario/ai-hive/blob/main/CHANGELOG.md"
   },
   "entries": [
+   {
+    "version": "0.80.1",
+    "date": "2026-12-12",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>No change you will notice in the app: a new check makes sure a lane that\nalready shipped can take new work and ship it again the usual way.</li>\n</ul>"
+   },
    {
     "version": "0.80.0",
     "date": "2026-12-11",
