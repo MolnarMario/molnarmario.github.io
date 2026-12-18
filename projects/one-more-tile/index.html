@@ -87,7 +87,7 @@
             <ul class="chapter__points">
               <li><b>Three puzzle types on one canvas.</b> Fill-a-pix clues cover the board, with sudoku patches (4×4 up to 9×9) and picross patches whose solution is part of the painting.</li>
               <li><b>Every region you finish reveals the art.</b> A content-aware watershed grows the regions along the picture&#39;s own edges, so a finished region shows a recognizable piece of the painting, not a random blob.</li>
-              <li><b>Ten paintings, saved as you go.</b> Each painting autosaves separately, with a timer that remembers your time. On character maps, finishing a region makes its character speak.</li>
+              <li><b>Eleven paintings, saved as you go.</b> Each painting autosaves separately, with a timer that remembers your time. On character maps, finishing a region makes its character speak.</li>
               <li><b>Weave it again.</b> Finished a canvas? New weave builds a completely new puzzle over the same painting, with its own save.</li>
             </ul>
           </section>
@@ -137,7 +137,7 @@
           </div>
           <h2 class="p-h">How it was built</h2>
           <div class="story">
-            <p>I started it on 13 June 2026 as a single HTML file. It still has no build step and no install: the game and its generator live in index.html, next to the precomputed boards. 62 versions shipped between June and December.</p>
+            <p>I started it on 13 June 2026 as a single HTML file. It still has no build step and no install: the game and its generator live in index.html, next to the precomputed boards. 63 versions shipped between June and December.</p>
             <h3 class="story__h">Decisions that mattered</h3>
             <ul class="decisions">
               <li><b>Repair the picture, never hand out answers.</b> Where the solver would stall on a truly ambiguous spot, the generator flips a few pixels of the stitch texture until every region falls to plain counting. That&#39;s why no tile is ever pre-filled, on any difficulty.</li>
@@ -157,20 +157,20 @@
         <section class="p-side__block" aria-labelledby="act-h">
           <h2 class="p-h" id="act-h">Repository activity</h2>
           <dl class="act">
-            <div><dt>Commits</dt><dd>127</dd></div>
-            <div><dt>Last commit</dt><dd><time datetime="2026-12-04" data-rel>Dec 4, 2026</time></dd></div>
-            <div><dt>Latest version</dt><dd>0.35.0</dd></div>
+            <div><dt>Commits</dt><dd>135</dd></div>
+            <div><dt>Last commit</dt><dd><time datetime="2026-12-18" data-rel>Dec 18, 2026</time></dd></div>
+            <div><dt>Latest version</dt><dd>0.36.0</dd></div>
             <div><dt>First commit</dt><dd>Jun 2026</dd></div>
           </dl>
-          <div class="weeks" role="img" aria-label="71 commits in the last 26 weeks, by week"><i style="--h:0.000" title="Week of Jun 22, 2026: 0 commits" class="is-zero"></i><i style="--h:0.647" title="Week of Jun 29, 2026: 11 commits"></i><i style="--h:0.235" title="Week of Jul 6, 2026: 4 commits"></i><i style="--h:0.059" title="Week of Jul 13, 2026: 1 commit"></i><i style="--h:0.294" title="Week of Jul 20, 2026: 5 commits"></i><i style="--h:0.353" title="Week of Jul 27, 2026: 6 commits"></i><i style="--h:1.000" title="Week of Aug 3, 2026: 17 commits"></i><i style="--h:0.588" title="Week of Aug 10, 2026: 10 commits"></i><i style="--h:0.000" title="Week of Aug 17, 2026: 0 commits" class="is-zero"></i><i style="--h:0.000" title="Week of Aug 24, 2026: 0 commits" class="is-zero"></i><i style="--h:0.000" title="Week of Aug 31, 2026: 0 commits" class="is-zero"></i><i style="--h:0.000" title="Week of Sep 7, 2026: 0 commits" class="is-zero"></i><i style="--h:0.000" title="Week of Sep 14, 2026: 0 commits" class="is-zero"></i><i style="--h:0.235" title="Week of Sep 21, 2026: 4 commits"></i><i style="--h:0.000" title="Week of Sep 28, 2026: 0 commits" class="is-zero"></i><i style="--h:0.000" title="Week of Oct 5, 2026: 0 commits" class="is-zero"></i><i style="--h:0.294" title="Week of Oct 12, 2026: 5 commits"></i><i style="--h:0.000" title="Week of Oct 19, 2026: 0 commits" class="is-zero"></i><i style="--h:0.000" title="Week of Oct 26, 2026: 0 commits" class="is-zero"></i><i style="--h:0.000" title="Week of Nov 2, 2026: 0 commits" class="is-zero"></i><i style="--h:0.294" title="Week of Nov 9, 2026: 5 commits"></i><i style="--h:0.000" title="Week of Nov 16, 2026: 0 commits" class="is-zero"></i><i style="--h:0.059" title="Week of Nov 23, 2026: 1 commit"></i><i style="--h:0.118" title="Week of Nov 30, 2026: 2 commits"></i><i style="--h:0.000" title="Week of Dec 7, 2026: 0 commits" class="is-zero"></i><i style="--h:0.000" title="Week of Dec 14, 2026: 0 commits" class="is-zero"></i></div>
+          <div class="weeks" role="img" aria-label="79 commits in the last 26 weeks, by week"><i style="--h:0.000" title="Week of Jun 22, 2026: 0 commits" class="is-zero"></i><i style="--h:0.647" title="Week of Jun 29, 2026: 11 commits"></i><i style="--h:0.235" title="Week of Jul 6, 2026: 4 commits"></i><i style="--h:0.059" title="Week of Jul 13, 2026: 1 commit"></i><i style="--h:0.294" title="Week of Jul 20, 2026: 5 commits"></i><i style="--h:0.353" title="Week of Jul 27, 2026: 6 commits"></i><i style="--h:1.000" title="Week of Aug 3, 2026: 17 commits"></i><i style="--h:0.588" title="Week of Aug 10, 2026: 10 commits"></i><i style="--h:0.000" title="Week of Aug 17, 2026: 0 commits" class="is-zero"></i><i style="--h:0.000" title="Week of Aug 24, 2026: 0 commits" class="is-zero"></i><i style="--h:0.000" title="Week of Aug 31, 2026: 0 commits" class="is-zero"></i><i style="--h:0.000" title="Week of Sep 7, 2026: 0 commits" class="is-zero"></i><i style="--h:0.000" title="Week of Sep 14, 2026: 0 commits" class="is-zero"></i><i style="--h:0.235" title="Week of Sep 21, 2026: 4 commits"></i><i style="--h:0.000" title="Week of Sep 28, 2026: 0 commits" class="is-zero"></i><i style="--h:0.000" title="Week of Oct 5, 2026: 0 commits" class="is-zero"></i><i style="--h:0.294" title="Week of Oct 12, 2026: 5 commits"></i><i style="--h:0.000" title="Week of Oct 19, 2026: 0 commits" class="is-zero"></i><i style="--h:0.000" title="Week of Oct 26, 2026: 0 commits" class="is-zero"></i><i style="--h:0.000" title="Week of Nov 2, 2026: 0 commits" class="is-zero"></i><i style="--h:0.294" title="Week of Nov 9, 2026: 5 commits"></i><i style="--h:0.000" title="Week of Nov 16, 2026: 0 commits" class="is-zero"></i><i style="--h:0.059" title="Week of Nov 23, 2026: 1 commit"></i><i style="--h:0.118" title="Week of Nov 30, 2026: 2 commits"></i><i style="--h:0.000" title="Week of Dec 7, 2026: 0 commits" class="is-zero"></i><i style="--h:0.471" title="Week of Dec 14, 2026: 8 commits"></i></div>
           <p class="weeks__cap"><span>26 weeks ago</span><span>This week</span></p>
           <h3 class="p-h p-h--sm">Latest commits</h3>
           <ol class="commits">
+            <li><a href="https://github.com/MolnarMario/one-more-tile/commit/30ccef4" target="_blank" rel="noopener"><code>30ccef4</code></a> <span>One coloured icon set for the whole UI (v0.37.0)</span> <time datetime="2026-12-18">Dec 18, 2026</time></li>
+            <li><a href="https://github.com/MolnarMario/one-more-tile/commit/45852b7" target="_blank" rel="noopener"><code>45852b7</code></a> <span>Hover outline back to its original thin style, in the accent (v0.36.2)</span> <time datetime="2026-12-18">Dec 18, 2026</time></li>
+            <li><a href="https://github.com/MolnarMario/one-more-tile/commit/928f17b" target="_blank" rel="noopener"><code>928f17b</code></a> <span>Clearer hover highlight, music control in the header (v0.36.1)</span> <time datetime="2026-12-18">Dec 18, 2026</time></li>
+            <li><a href="https://github.com/MolnarMario/one-more-tile/commit/f90e0b9" target="_blank" rel="noopener"><code>f90e0b9</code></a> <span>Add HammerTime, a new canvas (v0.36.0)</span> <time datetime="2026-12-18">Dec 18, 2026</time></li>
             <li><a href="https://github.com/MolnarMario/one-more-tile/commit/46444f0" target="_blank" rel="noopener"><code>46444f0</code></a> <span>Add Days Gone By, a private canvas behind an access code (v0.35.0)</span> <time datetime="2026-12-04">Dec 4, 2026</time></li>
-            <li><a href="https://github.com/MolnarMario/one-more-tile/commit/c91f0b5" target="_blank" rel="noopener"><code>c91f0b5</code></a> <span>Rewrite the README for new users (#27)</span> <time datetime="2026-11-25">Nov 25, 2026</time></li>
-            <li><a href="https://github.com/MolnarMario/one-more-tile/commit/d4d67e4" target="_blank" rel="noopener"><code>d4d67e4</code></a> <span>Note the map-card fix in the 0.34.1 changelog and release notes</span> <time datetime="2026-11-10">Nov 10, 2026</time></li>
-            <li><a href="https://github.com/MolnarMario/one-more-tile/commit/9648bbd" target="_blank" rel="noopener"><code>9648bbd</code></a> <span>Make adding a map touch only that map (v0.34.1)</span> <time datetime="2026-11-10">Nov 10, 2026</time></li>
-            <li><a href="https://github.com/MolnarMario/one-more-tile/commit/7c0e2f5" target="_blank" rel="noopener"><code>7c0e2f5</code></a> <span>Fix white bar above map-card thumbnails</span> <time datetime="2026-11-10">Nov 10, 2026</time></li>
           </ol>
           <p class="p-more"><a href="https://github.com/MolnarMario/one-more-tile/commits" target="_blank" rel="noopener">All commits on GitHub <span aria-hidden="true">&nearr;</span></a></p>
         </section>
@@ -184,6 +184,12 @@
         </div>
         <ol class="changes">
           <li class="change">
+            <p class="change__meta"><span class="entry__v">0.36.0</span><time datetime="2026-12-18">Dec 18, 2026</time></p>
+            <h3 class="change__title"><a href="changelog/#v0-36-0">HammerTime</a></h3>
+            <div class="change__body"><p>A new canvas, <strong>HammerTime 🔨</strong>: 34 regions, plus 8 sudoku and 8 picross
+squares. Like every canvas, it loads straight away and works on every difficulty.</p></div>
+          </li>
+          <li class="change">
             <p class="change__meta"><span class="entry__v">0.35.0</span><time datetime="2026-12-04">Dec 4, 2026</time></p>
             <h3 class="change__title"><a href="changelog/#v0-35-0">Days Gone By</a></h3>
             <div class="change__body"><p>A new canvas, <strong>Days Gone By</strong>. It's private: its card shows a padlock, and it
@@ -194,12 +200,6 @@ opens only with its access code. Tick "Remember on this device" to only enter it
             <h3 class="change__title"><a href="changelog/#v0-34-1">Canvas grid fix</a></h3>
             <div class="change__body"><p>Canvas thumbnails no longer slide down and leave an empty bar above the
 picture when a row of the grid is taller than the card.</p></div>
-          </li>
-          <li class="change">
-            <p class="change__meta"><span class="entry__v">0.33.1</span><time datetime="2026-09-25">Sep 25, 2026</time></p>
-            <h3 class="change__title"><a href="changelog/#v0-33-1">Versus and menu fixes</a></h3>
-            <div class="change__body"><p>In online versus, a joining player now sees the host on the scoreboard and
-in the opponents panel.</p></div>
           </li>
         </ol>
       </section>

@@ -4,39 +4,39 @@
  "url": "https://github.com/MolnarMario/ai-hive",
  "branch": "main",
  "created": "2026-07-05",
- "pushed": "2026-12-12",
- "commits": 1639,
+ "pushed": "2026-12-17",
+ "commits": 1665,
  "firstCommit": "2026-07-05",
  "lastCommit": {
-  "sha": "b692208",
-  "date": "2026-12-12",
-  "subject": "Merge pull request #161 from MolnarMario/integrate/2026-12-12-merged-lane-next-round"
+  "sha": "9b094d2",
+  "date": "2026-12-17",
+  "subject": "Merge pull request #163 from MolnarMario/integrate/2026-12-17-reviewer-overrides"
  },
  "recent": [
   {
-   "sha": "bddf759",
-   "date": "2026-12-12",
-   "subject": "README: 6495 checks"
+   "sha": "ba03304",
+   "date": "2026-12-17",
+   "subject": "README: 6555 checks"
   },
   {
-   "sha": "380d7d1",
-   "date": "2026-12-12",
-   "subject": "Bump to 0.80.1: merged lane's next round regression test"
+   "sha": "38a4fc1",
+   "date": "2026-12-17",
+   "subject": "Reviewers tip follows a renamed restored agent; override tooltip escapes names"
   },
   {
-   "sha": "251da35",
-   "date": "2026-12-12",
-   "subject": "Merged lane's next round: regression test reviewed clean"
+   "sha": "98ea8c2",
+   "date": "2026-12-17",
+   "subject": "README: 6553 checks"
   },
   {
-   "sha": "4b71050",
-   "date": "2026-12-12",
-   "subject": "Test: a merged lane's next round of work ships through the usual steps"
+   "sha": "1d0f25e",
+   "date": "2026-12-17",
+   "subject": "Reviewers tip follows a closed or renamed integrator; override line is plain text"
   },
   {
-   "sha": "04a9c5d",
-   "date": "2026-12-11",
-   "subject": "README: 6489 checks"
+   "sha": "5f0966a",
+   "date": "2026-12-17",
+   "subject": "README: 6550 checks"
   }
  ],
  "weeks": [
@@ -142,12 +142,12 @@
   ],
   [
    "2026-12-14",
-   0
+   26
   ]
  ],
  "facts": {
-  "pyLines": 133150,
-  "checks": 6495,
+  "pyLines": 134045,
+  "checks": 6555,
   "workers": 8
  },
  "log": {
@@ -157,6 +157,20 @@
    "url": "https://github.com/MolnarMario/ai-hive/blob/main/CHANGELOG.md"
   },
   "entries": [
+   {
+    "version": "0.81.1",
+    "date": "2026-12-17",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>The workspace Reviewers window now says when an agent runs reviewers of\nits own instead of the list you are editing, and names them, including\nthe integrator. The Reviewers button's tooltip names the integrator's\nown reviewers too.</li>\n</ul>"
+   },
+   {
+    "version": "0.81.0",
+    "date": "2026-12-17",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>The New Agent dialog has a \"Make this the default for new agents\" box.\nTick it and every new agent opens on the type, model, effort and mode\nyou picked instead of Claude on Opus 5.5 at High.</li>\n<li>The agent type list shows the providers' real logos for Claude, OpenAI,\nGemini, Grok and Meta instead of look-alikes.</li>\n<li>\"Check for CLI updates at start-up\" in Options now updates Codex and\nGrok too, and checks every CLI at the same time, so startup waits only\nfor the slowest one.</li>\n</ul>"
+   },
    {
     "version": "0.80.1",
     "date": "2026-12-12",
