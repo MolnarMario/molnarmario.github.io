@@ -4,39 +4,39 @@
  "url": "https://github.com/MolnarMario/ai-hive",
  "branch": "main",
  "created": "2026-07-05",
- "pushed": "2026-12-17",
- "commits": 1665,
+ "pushed": "2026-12-19",
+ "commits": 1681,
  "firstCommit": "2026-07-05",
  "lastCommit": {
-  "sha": "9b094d2",
-  "date": "2026-12-17",
-  "subject": "Merge pull request #163 from MolnarMario/integrate/2026-12-17-reviewer-overrides"
+  "sha": "6925e9b",
+  "date": "2026-12-19",
+  "subject": "Merge pull request #164 from MolnarMario/integrate/2026-12-19-terminal-paint-cache"
  },
  "recent": [
   {
-   "sha": "ba03304",
-   "date": "2026-12-17",
-   "subject": "README: 6555 checks"
+   "sha": "234a5fe",
+   "date": "2026-12-19",
+   "subject": "README: 6599 checks"
   },
   {
-   "sha": "38a4fc1",
-   "date": "2026-12-17",
-   "subject": "Reviewers tip follows a renamed restored agent; override tooltip escapes names"
+   "sha": "8693089",
+   "date": "2026-12-19",
+   "subject": "Gear poll keeps samples of a changing job and delivers each agent's result as read"
   },
   {
-   "sha": "98ea8c2",
-   "date": "2026-12-17",
-   "subject": "README: 6553 checks"
+   "sha": "4dce71a",
+   "date": "2026-12-19",
+   "subject": "Changelog for 0.81.2 covers the startup and polling work"
   },
   {
-   "sha": "1d0f25e",
-   "date": "2026-12-17",
-   "subject": "Reviewers tip follows a closed or renamed integrator; override line is plain text"
+   "sha": "7c63de4",
+   "date": "2026-12-19",
+   "subject": "Smoke test speedups ready for integration"
   },
   {
-   "sha": "5f0966a",
-   "date": "2026-12-17",
-   "subject": "README: 6550 checks"
+   "sha": "d06e907",
+   "date": "2026-12-19",
+   "subject": "Isolate stubbed reviews, wait for actual submits and reuse smoke Git fixtures"
   }
  ],
  "weeks": [
@@ -142,12 +142,12 @@
   ],
   [
    "2026-12-14",
-   26
+   42
   ]
  ],
  "facts": {
-  "pyLines": 134045,
-  "checks": 6555,
+  "pyLines": 134624,
+  "checks": 6599,
   "workers": 8
  },
  "log": {
@@ -157,6 +157,13 @@
    "url": "https://github.com/MolnarMario/ai-hive/blob/main/CHANGELOG.md"
   },
   "entries": [
+   {
+    "version": "0.81.2",
+    "date": "2026-12-19",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>Agent cards draw much faster: a card now redraws only the rows that\nchanged instead of its whole screen each time, so typing, scrolling and\nwatching several busy agents at once takes less work.</li>\n<li>Opening AI Hive with many agents is faster, and so is adding or closing an\nagent or workspace: only the cards that changed are laid out again.</li>\n<li>Checking agents for background commands no longer makes the window stutter\nwhen Windows is slow to answer.</li>\n</ul>"
+   },
    {
     "version": "0.81.1",
     "date": "2026-12-17",
