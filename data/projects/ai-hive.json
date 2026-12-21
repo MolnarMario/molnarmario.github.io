@@ -4,15 +4,30 @@
  "url": "https://github.com/MolnarMario/ai-hive",
  "branch": "main",
  "created": "2026-07-05",
- "pushed": "2026-12-19",
- "commits": 1681,
+ "pushed": "2026-12-20",
+ "commits": 1685,
  "firstCommit": "2026-07-05",
  "lastCommit": {
-  "sha": "6925e9b",
-  "date": "2026-12-19",
-  "subject": "Merge pull request #164 from MolnarMario/integrate/2026-12-19-terminal-paint-cache"
+  "sha": "f5f5d18",
+  "date": "2026-12-20",
+  "subject": "Merge pull request #165 from MolnarMario/integrate/2026-12-20-sleep-sticks"
  },
  "recent": [
+  {
+   "sha": "6c30582",
+   "date": "2026-12-20",
+   "subject": "README: 6608 checks"
+  },
+  {
+   "sha": "0cc02cd",
+   "date": "2026-12-20",
+   "subject": "Keep a sleeper held for its missing folder asleep in every path"
+  },
+  {
+   "sha": "f33a06e",
+   "date": "2026-12-20",
+   "subject": "An agent Free up RAM put to sleep stays asleep until the user wakes it (0.82.0)"
+  },
   {
    "sha": "234a5fe",
    "date": "2026-12-19",
@@ -22,28 +37,9 @@
    "sha": "8693089",
    "date": "2026-12-19",
    "subject": "Gear poll keeps samples of a changing job and delivers each agent's result as read"
-  },
-  {
-   "sha": "4dce71a",
-   "date": "2026-12-19",
-   "subject": "Changelog for 0.81.2 covers the startup and polling work"
-  },
-  {
-   "sha": "7c63de4",
-   "date": "2026-12-19",
-   "subject": "Smoke test speedups ready for integration"
-  },
-  {
-   "sha": "d06e907",
-   "date": "2026-12-19",
-   "subject": "Isolate stubbed reviews, wait for actual submits and reuse smoke Git fixtures"
   }
  ],
  "weeks": [
-  [
-   "2026-06-22",
-   0
-  ],
   [
    "2026-06-29",
    3
@@ -142,12 +138,16 @@
   ],
   [
    "2026-12-14",
-   42
+   46
+  ],
+  [
+   "2026-12-21",
+   0
   ]
  ],
  "facts": {
-  "pyLines": 134624,
-  "checks": 6599,
+  "pyLines": 134716,
+  "checks": 6608,
   "workers": 8
  },
  "log": {
@@ -157,6 +157,13 @@
    "url": "https://github.com/MolnarMario/ai-hive/blob/main/CHANGELOG.md"
   },
   "entries": [
+   {
+    "version": "0.82.0",
+    "date": "2026-12-20",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>An agent that Free up RAM put to sleep now stays asleep until you wake it,\neven after you close and reopen AI Hive or turn Sleep inactive agents off.\nBefore, turning either Free up RAM switch off made every sleeping agent\nresume at the next start. As before, Ship finished lanes, a message you\nscheduled and a review waiting on a usage limit still wake the agent they\nare for.</li>\n<li>\"Keep them asleep at startup\" in Options is now called \"Sleep inactive at\nstartup\". It decides only whether agents that were still running, but\ninactive, start asleep.</li>\n</ul>"
+   },
    {
     "version": "0.81.2",
     "date": "2026-12-19",
