@@ -4,15 +4,25 @@
  "url": "https://github.com/MolnarMario/ai-hive",
  "branch": "main",
  "created": "2026-07-05",
- "pushed": "2026-12-20",
- "commits": 1685,
+ "pushed": "2026-12-22",
+ "commits": 1688,
  "firstCommit": "2026-07-05",
  "lastCommit": {
-  "sha": "f5f5d18",
-  "date": "2026-12-20",
-  "subject": "Merge pull request #165 from MolnarMario/integrate/2026-12-20-sleep-sticks"
+  "sha": "70dc401",
+  "date": "2026-12-22",
+  "subject": "Merge pull request #166 from MolnarMario/integrate/2026-12-22-claude-models"
  },
  "recent": [
+  {
+   "sha": "b612f12",
+   "date": "2026-12-22",
+   "subject": "README: 6610 checks"
+  },
+  {
+   "sha": "29b53ec",
+   "date": "2026-12-22",
+   "subject": "Model picker: Opus 5.6, Sonnet 5.6 and Fable 5.2 (0.82.1)"
+  },
   {
    "sha": "6c30582",
    "date": "2026-12-20",
@@ -27,16 +37,6 @@
    "sha": "f33a06e",
    "date": "2026-12-20",
    "subject": "An agent Free up RAM put to sleep stays asleep until the user wakes it (0.82.0)"
-  },
-  {
-   "sha": "234a5fe",
-   "date": "2026-12-19",
-   "subject": "README: 6599 checks"
-  },
-  {
-   "sha": "8693089",
-   "date": "2026-12-19",
-   "subject": "Gear poll keeps samples of a changing job and delivers each agent's result as read"
   }
  ],
  "weeks": [
@@ -142,12 +142,12 @@
   ],
   [
    "2026-12-21",
-   0
+   3
   ]
  ],
  "facts": {
-  "pyLines": 134716,
-  "checks": 6608,
+  "pyLines": 134740,
+  "checks": 6610,
   "workers": 8
  },
  "log": {
@@ -157,6 +157,13 @@
    "url": "https://github.com/MolnarMario/ai-hive/blob/main/CHANGELOG.md"
   },
   "entries": [
+   {
+    "version": "0.82.1",
+    "date": "2026-12-22",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>The New Agent model picker lists Claude's current models: Opus 5.6,\nSonnet 5.6 and Fable 5.2. The entries called Opus 5.5, Sonnet 5.5 and\nFable 5.1 already started these newer models once Claude Code was up to\ndate; now the names match what runs.</li>\n<li>Opus 5.5, Sonnet 5.5 and Fable 5.1 stay in the picker as entries of their\nown, and each starts exactly that model.</li>\n<li>Opus 5.6 and Sonnet 5.6 can be picked as reviewers, and a Claude reviewer\nyou add starts on Opus 5.6. Reviewers you already picked stay as they are.</li>\n<li>Token usage now counts the cost of Opus 5.6 and Sonnet 5.6.</li>\n</ul>"
+   },
    {
     "version": "0.82.0",
     "date": "2026-12-20",
