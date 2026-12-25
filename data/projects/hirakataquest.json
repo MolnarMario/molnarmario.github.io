@@ -4,39 +4,39 @@
  "url": "https://github.com/MolnarMario/HiraKataQuest",
  "branch": "main",
  "created": "2026-07-04",
- "pushed": "2026-11-25",
- "commits": 169,
+ "pushed": "2026-12-25",
+ "commits": 188,
  "firstCommit": "2026-07-04",
  "lastCommit": {
-  "sha": "e8a0246",
-  "date": "2026-11-25",
-  "subject": "Rewrite the README for new users (#67)"
+  "sha": "1f4ecd1",
+  "date": "2026-12-25",
+  "subject": "Merge pull request #70 from MolnarMario/integrate/ux-ui-phases-1-2"
  },
  "recent": [
   {
-   "sha": "e8a0246",
-   "date": "2026-11-25",
-   "subject": "Rewrite the README for new users (#67)"
+   "sha": "e4c4a4d",
+   "date": "2026-12-25",
+   "subject": "Finish UX/UI plan phases 1 and 2"
   },
   {
-   "sha": "d2b601e",
-   "date": "2026-10-16",
-   "subject": "Document the measured picker collapse and the font-scaled reveal reserve"
+   "sha": "7ba47c1",
+   "date": "2026-12-25",
+   "subject": "Name the exact Library hint texts in the next-steps file"
   },
   {
-   "sha": "4e5d919",
-   "date": "2026-10-16",
-   "subject": "Keep the flashcard glyph visible when the keyboard leaves a tiny card"
+   "sha": "d53b0d1",
+   "date": "2026-12-25",
+   "subject": "Write down the remaining UX/UI work"
   },
   {
-   "sha": "ad9dd09",
-   "date": "2026-10-16",
-   "subject": "Grow the flashcard reveal reserve with the font so its badges stay visible"
+   "sha": "22d1e88",
+   "date": "2026-12-25",
+   "subject": "Replace the brown palette with flag red, white and cool gray"
   },
   {
-   "sha": "bd91d63",
-   "date": "2026-10-16",
-   "subject": "Keep a gap between Study scope row text and its value"
+   "sha": "d90b168",
+   "date": "2026-12-25",
+   "subject": "Warm up the light theme and make small text readable (UX plan phase 2)"
   }
  ],
  "weeks": [
@@ -142,13 +142,13 @@
   ],
   [
    "2026-12-21",
-   0
+   19
   ]
  ],
  "facts": {
-  "ktLines": 29217,
-  "tests": 279,
-  "testFiles": 29,
+  "ktLines": 29723,
+  "tests": 288,
+  "testFiles": 33,
   "words": 844
  },
  "log": {

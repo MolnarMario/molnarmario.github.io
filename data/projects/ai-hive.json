@@ -4,39 +4,39 @@
  "url": "https://github.com/MolnarMario/ai-hive",
  "branch": "main",
  "created": "2026-07-05",
- "pushed": "2026-12-22",
- "commits": 1688,
+ "pushed": "2026-12-25",
+ "commits": 1696,
  "firstCommit": "2026-07-05",
  "lastCommit": {
-  "sha": "70dc401",
-  "date": "2026-12-22",
-  "subject": "Merge pull request #166 from MolnarMario/integrate/2026-12-22-claude-models"
+  "sha": "5708901",
+  "date": "2026-12-25",
+  "subject": "Merge pull request #167 from MolnarMario/integrate/2026-12-25-codex-reply-stamps"
  },
  "recent": [
   {
-   "sha": "b612f12",
-   "date": "2026-12-22",
-   "subject": "README: 6610 checks"
+   "sha": "c161a63",
+   "date": "2026-12-25",
+   "subject": "README: 6634 checks"
   },
   {
-   "sha": "29b53ec",
-   "date": "2026-12-22",
-   "subject": "Model picker: Opus 5.6, Sonnet 5.6 and Fable 5.2 (0.82.1)"
+   "sha": "c7d220e",
+   "date": "2026-12-25",
+   "subject": "Rebuilt cards keep the terminal modes set before the replayed tail"
   },
   {
-   "sha": "6c30582",
-   "date": "2026-12-20",
-   "subject": "README: 6608 checks"
+   "sha": "94117d8",
+   "date": "2026-12-25",
+   "subject": "Version 0.82.2: Codex reply stamps"
   },
   {
-   "sha": "0cc02cd",
-   "date": "2026-12-20",
-   "subject": "Keep a sleeper held for its missing folder asleep in every path"
+   "sha": "850dd0c",
+   "date": "2026-12-25",
+   "subject": "Codex reply stamps: reviewed"
   },
   {
-   "sha": "f33a06e",
-   "date": "2026-12-20",
-   "subject": "An agent Free up RAM put to sleep stays asleep until the user wakes it (0.82.0)"
+   "sha": "2b3d390",
+   "date": "2026-12-25",
+   "subject": "Codex stamps: match a footer only within its own turn, reread a rewritten rollout"
   }
  ],
  "weeks": [
@@ -142,12 +142,12 @@
   ],
   [
    "2026-12-21",
-   3
+   11
   ]
  ],
  "facts": {
-  "pyLines": 134740,
-  "checks": 6610,
+  "pyLines": 135169,
+  "checks": 6634,
   "workers": 8
  },
  "log": {
@@ -157,6 +157,13 @@
    "url": "https://github.com/MolnarMario/ai-hive/blob/main/CHANGELOG.md"
   },
   "entries": [
+   {
+    "version": "0.82.2",
+    "date": "2026-12-25",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>In a Codex card, the date and time of a finished reply now sits under that\nreply's own \"Worked for\" line and moves with it when Codex scrolls. Before,\nit stayed on one row of the card, often around the input box, while the\nconversation moved past it.</li>\n<li>A Codex card no longer shows a reply time where no reply ended, such as\nafter picking a model in a menu or interrupting a turn.</li>\n</ul>"
+   },
    {
     "version": "0.82.1",
     "date": "2026-12-22",
