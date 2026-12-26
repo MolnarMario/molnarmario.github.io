@@ -4,39 +4,39 @@
  "url": "https://github.com/MolnarMario/HiraKataQuest",
  "branch": "main",
  "created": "2026-07-04",
- "pushed": "2026-12-25",
- "commits": 188,
+ "pushed": "2026-12-26",
+ "commits": 212,
  "firstCommit": "2026-07-04",
  "lastCommit": {
-  "sha": "1f4ecd1",
-  "date": "2026-12-25",
-  "subject": "Merge pull request #70 from MolnarMario/integrate/ux-ui-phases-1-2"
+  "sha": "864eb84",
+  "date": "2026-12-26",
+  "subject": "Merge pull request #75 from MolnarMario/fix/katakana-home-and-espresso"
  },
  "recent": [
   {
-   "sha": "e4c4a4d",
-   "date": "2026-12-25",
-   "subject": "Finish UX/UI plan phases 1 and 2"
+   "sha": "93cab7d",
+   "date": "2026-12-26",
+   "subject": "Show ア on the Katakana home cards and update Espresso for Android 17"
   },
   {
-   "sha": "7ba47c1",
-   "date": "2026-12-25",
-   "subject": "Name the exact Library hint texts in the next-steps file"
+   "sha": "4939b53",
+   "date": "2026-12-26",
+   "subject": "Restore the FontWeight import dropped by the merge"
   },
   {
-   "sha": "d53b0d1",
-   "date": "2026-12-25",
-   "subject": "Write down the remaining UX/UI work"
+   "sha": "7a5f8a4",
+   "date": "2026-12-26",
+   "subject": "Finish the home card, progress bar and Next button fixes"
   },
   {
-   "sha": "22d1e88",
-   "date": "2026-12-25",
-   "subject": "Replace the brown palette with flag red, white and cool gray"
+   "sha": "b005725",
+   "date": "2026-12-26",
+   "subject": "Match the home cards to the active script, redden the progress bar, enlarge Next"
   },
   {
-   "sha": "d90b168",
-   "date": "2026-12-25",
-   "subject": "Warm up the light theme and make small text readable (UX plan phase 2)"
+   "sha": "f54401b",
+   "date": "2026-12-26",
+   "subject": "Long words: review clean"
   }
  ],
  "weeks": [
@@ -142,13 +142,13 @@
   ],
   [
    "2026-12-21",
-   19
+   43
   ]
  ],
  "facts": {
-  "ktLines": 29723,
-  "tests": 288,
-  "testFiles": 33,
+  "ktLines": 31594,
+  "tests": 315,
+  "testFiles": 35,
   "words": 844
  },
  "log": {

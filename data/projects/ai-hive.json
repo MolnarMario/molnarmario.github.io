@@ -4,39 +4,39 @@
  "url": "https://github.com/MolnarMario/ai-hive",
  "branch": "main",
  "created": "2026-07-05",
- "pushed": "2026-12-25",
- "commits": 1696,
+ "pushed": "2026-12-26",
+ "commits": 1718,
  "firstCommit": "2026-07-05",
  "lastCommit": {
-  "sha": "5708901",
-  "date": "2026-12-25",
-  "subject": "Merge pull request #167 from MolnarMario/integrate/2026-12-25-codex-reply-stamps"
+  "sha": "1a7e789",
+  "date": "2026-12-26",
+  "subject": "Merge pull request #170 from MolnarMario/integrate/2026-12-26-usage-input-box"
  },
  "recent": [
   {
-   "sha": "c161a63",
-   "date": "2026-12-25",
-   "subject": "README: 6634 checks"
+   "sha": "8135c04",
+   "date": "2026-12-26",
+   "subject": "README: 6669 checks"
   },
   {
-   "sha": "c7d220e",
-   "date": "2026-12-25",
-   "subject": "Rebuilt cards keep the terminal modes set before the replayed tail"
+   "sha": "97d2005",
+   "date": "2026-12-26",
+   "subject": "fix: a repaint waits out the whole short redraw, and a submit ends its hold"
   },
   {
-   "sha": "94117d8",
+   "sha": "50e0b1e",
    "date": "2026-12-25",
-   "subject": "Version 0.82.2: Codex reply stamps"
+   "subject": "Version 0.82.5: closing /usage no longer strands the input box"
   },
   {
-   "sha": "850dd0c",
+   "sha": "c7c3f45",
    "date": "2026-12-25",
-   "subject": "Codex reply stamps: reviewed"
+   "subject": "Stranded input box after /usage: reviewed and ready"
   },
   {
-   "sha": "2b3d390",
+   "sha": "3edde3c",
    "date": "2026-12-25",
-   "subject": "Codex stamps: match a footer only within its own turn, reread a rewritten rollout"
+   "subject": "A requested repaint waits for Claude's redraw, so a closed /usage heals"
   }
  ],
  "weeks": [
@@ -142,12 +142,12 @@
   ],
   [
    "2026-12-21",
-   11
+   33
   ]
  ],
  "facts": {
-  "pyLines": 135169,
-  "checks": 6634,
+  "pyLines": 135646,
+  "checks": 6669,
   "workers": 8
  },
  "log": {
@@ -157,6 +157,27 @@
    "url": "https://github.com/MolnarMario/ai-hive/blob/main/CHANGELOG.md"
   },
   "entries": [
+   {
+    "version": "0.82.5",
+    "date": "2026-12-25",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>Closing /usage in a Claude card no longer leaves the input box stranded\nhigh on the card with blank rows below it, or the lines above it doubled in\nthe scrollback. Recent Claude Code versions redraw later after a size\nchange, and AI Hive now waits for that redraw.</li>\n</ul>"
+   },
+   {
+    "version": "0.82.4",
+    "date": "2026-12-25",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>Closing an agent whose lane holds very long file paths, such as an Android\nbuild leaves behind, now removes the whole lane. Before, Windows refused\nto delete those files and half the folder stayed.</li>\n<li>If a lane is still only partly removed, because another program holds a\nfile in it, the notice now says so and says what you can delete. It no\nlonger offers to resume the agent in that folder.</li>\n</ul>"
+   },
+   {
+    "version": "0.82.3",
+    "date": "2026-12-25",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>When a Claude agent shows you a question or a permission prompt to pick\nfrom, its \"?\" no longer goes out because you clicked away from the card.</li>\n<li>A question also lights its \"?\" when Claude is late writing it to the\nconversation file. Before, AI Hive took such a question for a false alarm\nand never showed the \"?\".</li>\n</ul>"
+   },
    {
     "version": "0.82.2",
     "date": "2026-12-25",
