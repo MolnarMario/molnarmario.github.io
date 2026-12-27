@@ -4,39 +4,39 @@
  "url": "https://github.com/MolnarMario/ai-hive",
  "branch": "main",
  "created": "2026-07-05",
- "pushed": "2026-12-26",
- "commits": 1718,
+ "pushed": "2026-12-27",
+ "commits": 1748,
  "firstCommit": "2026-07-05",
  "lastCommit": {
-  "sha": "1a7e789",
-  "date": "2026-12-26",
-  "subject": "Merge pull request #170 from MolnarMario/integrate/2026-12-26-usage-input-box"
+  "sha": "234b2d6",
+  "date": "2026-12-27",
+  "subject": "Merge pull request #174 from MolnarMario/integrate/2026-12-27-diff-viewer-codex-limits"
  },
  "recent": [
   {
-   "sha": "8135c04",
-   "date": "2026-12-26",
-   "subject": "README: 6669 checks"
+   "sha": "b84d0c5",
+   "date": "2026-12-27",
+   "subject": "README: 6772 checks"
   },
   {
-   "sha": "97d2005",
-   "date": "2026-12-26",
-   "subject": "fix: a repaint waits out the whole short redraw, and a submit ends its hold"
+   "sha": "5bd6012",
+   "date": "2026-12-27",
+   "subject": "Fixes from the code review of the merged lanes"
   },
   {
-   "sha": "50e0b1e",
-   "date": "2026-12-25",
-   "subject": "Version 0.82.5: closing /usage no longer strands the input box"
+   "sha": "09e69db",
+   "date": "2026-12-27",
+   "subject": "Version 0.84.0: GitHub-style View changes, Codex usage-limit cut-offs"
   },
   {
-   "sha": "c7c3f45",
-   "date": "2026-12-25",
-   "subject": "Stranded input box after /usage: reviewed and ready"
+   "sha": "4f9fa0d",
+   "date": "2026-12-27",
+   "subject": "Codex usage-limit cut-offs are read from the conversation file"
   },
   {
-   "sha": "3edde3c",
-   "date": "2026-12-25",
-   "subject": "A requested repaint waits for Claude's redraw, so a closed /usage heals"
+   "sha": "099001e",
+   "date": "2026-12-27",
+   "subject": "A second Codex cut-off in the same window is filed and survives a restart"
   }
  ],
  "weeks": [
@@ -142,12 +142,12 @@
   ],
   [
    "2026-12-21",
-   33
+   63
   ]
  ],
  "facts": {
-  "pyLines": 135646,
-  "checks": 6669,
+  "pyLines": 138870,
+  "checks": 6772,
   "workers": 8
  },
  "log": {
@@ -157,6 +157,34 @@
    "url": "https://github.com/MolnarMario/ai-hive/blob/main/CHANGELOG.md"
   },
   "entries": [
+   {
+    "version": "0.84.0",
+    "date": "2026-12-27",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>View changes on a lane chip is a new window that reads like a GitHub pull\nrequest: a folder tree with a filter, line numbers, syntax colors, the\nchanged words marked, and unified or side by side. Search it with Ctrl+F,\ntick files as Viewed, and copy code without the plus and minus signs. It\nalso shows files not added to git yet, and one file with a very long\nchange no longer hides the files after it.</li>\n<li>Copy diff no longer gives a patch git calls corrupt when the last change\nends in blank lines.</li>\n<li>Codex agents stopped by their usage limit are flagged and continue by\nthemselves again when it resets. Recent Codex versions draw that message\nin a way AI Hive could not read, so it now reads the conversation file.</li>\n<li>Codex agents a usage limit cut off before the PC was turned off are now\ncontinued at the next launch, as Claude and Gemini agents already were.</li>\n</ul>"
+   },
+   {
+    "version": "0.83.2",
+    "date": "2026-12-26",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>No change you will notice in the app: two of AI Hive's own checks no longer\nfail when the PC is busy.</li>\n</ul>"
+   },
+   {
+    "version": "0.83.1",
+    "date": "2026-12-26",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>No change you will notice in the app: a recommendation was removed from the\nperformance notes in the project's docs.</li>\n</ul>"
+   },
+   {
+    "version": "0.83.0",
+    "date": "2026-12-26",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>The integrator now has one list of reviewers. Reviewers on its card and\nIntegrator under Reviewers in the workspace header edit the same list, so\nthey can no longer disagree. If your integrator had reviewers of its own,\nthey become the workspace's Integrator list.</li>\n<li>Changing the Implementers list in the workspace header now applies to\nevery lane agent, including those you had given reviewers of their own.\nYou can still give one agent others from its card afterwards.</li>\n<li>Delete workspace always asks first. Before, one click deleted a workspace\nat once when none of its agents was running.</li>\n<li>Watching lanes takes less work: when an agent finishes a turn, AI Hive\nchecks only that agent's project, and a lane where nothing changed needs\nabout half the git calls.</li>\n<li>A git command that times out no longer hides a lane's \"Task done\" check\nmark until the next commit.</li>\n</ul>"
+   },
    {
     "version": "0.82.5",
     "date": "2026-12-25",

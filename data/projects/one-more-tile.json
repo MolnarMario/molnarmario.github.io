@@ -4,39 +4,39 @@
  "url": "https://github.com/MolnarMario/one-more-tile",
  "branch": "master",
  "created": "2026-06-13",
- "pushed": "2026-12-18",
- "commits": 135,
+ "pushed": "2026-12-27",
+ "commits": 163,
  "firstCommit": "2026-06-13",
  "lastCommit": {
-  "sha": "929a539",
-  "date": "2026-12-18",
-  "subject": "Merge pull request #32 from MolnarMario/feature/icon-set"
+  "sha": "67be9fe",
+  "date": "2026-12-27",
+  "subject": "Merge pull request #34 from MolnarMario/integrate/2026-12-27-hover-wash"
  },
  "recent": [
   {
-   "sha": "30ccef4",
-   "date": "2026-12-18",
-   "subject": "One coloured icon set for the whole UI (v0.37.0)"
+   "sha": "e0069ff",
+   "date": "2026-12-27",
+   "subject": "Bring back the gold 3x3 hover wash (v0.38.1)"
   },
   {
-   "sha": "45852b7",
-   "date": "2026-12-18",
-   "subject": "Hover outline back to its original thin style, in the accent (v0.36.2)"
+   "sha": "d2067a9",
+   "date": "2026-12-27",
+   "subject": "Integrate the 0.37.0 review fixes as 0.38.0"
   },
   {
-   "sha": "928f17b",
-   "date": "2026-12-18",
-   "subject": "Clearer hover highlight, music control in the header (v0.36.1)"
+   "sha": "bfbec27",
+   "date": "2026-12-27",
+   "subject": "Fix five faults the third review round found"
   },
   {
-   "sha": "f90e0b9",
-   "date": "2026-12-18",
-   "subject": "Add HammerTime, a new canvas (v0.36.0)"
+   "sha": "bff066e",
+   "date": "2026-12-27",
+   "subject": "Fix six faults the second review round found"
   },
   {
-   "sha": "46444f0",
-   "date": "2026-12-04",
-   "subject": "Add Days Gone By, a private canvas behind an access code (v0.35.0)"
+   "sha": "a1be712",
+   "date": "2026-12-27",
+   "subject": "Fix five faults the integration review found, each with a journey"
   }
  ],
  "weeks": [
@@ -142,7 +142,7 @@
   ],
   [
    "2026-12-21",
-   0
+   28
   ]
  ],
  "facts": {
@@ -155,6 +155,13 @@
    "url": "https://github.com/MolnarMario/one-more-tile/blob/master/RELEASE-NOTES.md"
   },
   "entries": [
+   {
+    "version": "0.38.0",
+    "date": "2026-12-27",
+    "dated": "heading",
+    "title": "Safer saves, steadier online play",
+    "html": "<ul>\n<li>Playing the same canvas in two tabs no longer loses stitches: if both changed\nit, you choose which version to keep.</li>\n<li>The game tells you when your progress could not be saved, and lets you try\nagain or save it to a file.</li>\n<li>Resetting, importing or keeping a friend's board first keeps a copy of what you\nhad. Find it under ⋯ → Share → Earlier versions.</li>\n<li>Online co-op boards stay in step, and races start and end together. Everyone in\na session needs this version: reload the page if a friend can't join.</li>\n<li>You can play with the keyboard, and pinching to zoom no longer leaves a mark.</li>\n<li>Options can skip the weaving animation.</li>\n</ul>"
+   },
    {
     "version": "0.36.0",
     "date": "2026-12-18",

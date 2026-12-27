@@ -5,14 +5,19 @@
  "branch": "main",
  "created": "2026-07-04",
  "pushed": "2026-12-26",
- "commits": 212,
+ "commits": 214,
  "firstCommit": "2026-07-04",
  "lastCommit": {
-  "sha": "864eb84",
+  "sha": "c6293ae",
   "date": "2026-12-26",
-  "subject": "Merge pull request #75 from MolnarMario/fix/katakana-home-and-espresso"
+  "subject": "Merge pull request #76 from MolnarMario/feat/title-script-easter-egg"
  },
  "recent": [
+  {
+   "sha": "884dbcc",
+   "date": "2026-12-26",
+   "subject": "Switch script by tapping Hira or Kata in the home title"
+  },
   {
    "sha": "93cab7d",
    "date": "2026-12-26",
@@ -32,11 +37,6 @@
    "sha": "b005725",
    "date": "2026-12-26",
    "subject": "Match the home cards to the active script, redden the progress bar, enlarge Next"
-  },
-  {
-   "sha": "f54401b",
-   "date": "2026-12-26",
-   "subject": "Long words: review clean"
   }
  ],
  "weeks": [
@@ -142,12 +142,12 @@
   ],
   [
    "2026-12-21",
-   43
+   45
   ]
  ],
  "facts": {
-  "ktLines": 31594,
-  "tests": 315,
+  "ktLines": 31694,
+  "tests": 316,
   "testFiles": 35,
   "words": 844
  },

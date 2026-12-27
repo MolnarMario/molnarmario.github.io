@@ -4,39 +4,39 @@
  "url": "https://github.com/MolnarMario/lifting-app",
  "branch": "main",
  "created": "2026-06-11",
- "pushed": "2026-11-25",
- "commits": 47,
+ "pushed": "2026-12-26",
+ "commits": 61,
  "firstCommit": "2026-06-11",
  "lastCommit": {
-  "sha": "581b24b",
-  "date": "2026-11-25",
-  "subject": "Rewrite the README for new users (#5)"
+  "sha": "cfa7051",
+  "date": "2026-12-26",
+  "subject": "Merge pull request #6 from MolnarMario/integrate/code-review-fixes"
  },
  "recent": [
   {
-   "sha": "581b24b",
-   "date": "2026-11-25",
-   "subject": "Rewrite the README for new users (#5)"
+   "sha": "059a41c",
+   "date": "2026-12-26",
+   "subject": "Publish the current build: code review fixes"
   },
   {
-   "sha": "e03956c",
-   "date": "2026-10-16",
-   "subject": "Serve Ironlog from ironlog.thebarbellengineer.com"
+   "sha": "cebc674",
+   "date": "2026-12-26",
+   "subject": "Finish the code review fixes"
   },
   {
-   "sha": "2e2a712",
-   "date": "2026-10-15",
-   "subject": "Publish the current build: fixes from the joint Claude and Luna review"
+   "sha": "6584212",
+   "date": "2026-12-26",
+   "subject": "Fix what the eighth review found"
   },
   {
-   "sha": "0b46ce7",
-   "date": "2026-10-15",
-   "subject": "Report the carbs imported cans lose"
+   "sha": "65b5d5a",
+   "date": "2026-12-26",
+   "subject": "Fix what the seventh review found"
   },
   {
-   "sha": "2729775",
-   "date": "2026-10-15",
-   "subject": "Mark the review fixes ready to ship"
+   "sha": "b276de8",
+   "date": "2026-12-26",
+   "subject": "Fix what the sixth review found"
   }
  ],
  "weeks": [
@@ -142,7 +142,7 @@
   ],
   [
    "2026-12-21",
-   0
+   14
   ]
  ],
  "facts": {
@@ -156,6 +156,70 @@
    "url": "https://github.com/MolnarMario/lifting-app/commits"
   },
   "entries": [
+   {
+    "version": null,
+    "date": "2026-12-26",
+    "dated": "commit",
+    "title": null,
+    "commits": [
+     {
+      "sha": "059a41c",
+      "subject": "Publish the current build: code review fixes"
+     },
+     {
+      "sha": "cebc674",
+      "subject": "Finish the code review fixes"
+     },
+     {
+      "sha": "6584212",
+      "subject": "Fix what the eighth review found"
+     },
+     {
+      "sha": "65b5d5a",
+      "subject": "Fix what the seventh review found"
+     },
+     {
+      "sha": "b276de8",
+      "subject": "Fix what the sixth review found"
+     },
+     {
+      "sha": "596bded",
+      "subject": "Fix what the fifth review found"
+     }
+    ]
+   },
+   {
+    "version": null,
+    "date": "2026-12-25",
+    "dated": "commit",
+    "title": null,
+    "commits": [
+     {
+      "sha": "720c5c4",
+      "subject": "Fix what the fourth review found"
+     },
+     {
+      "sha": "9def9c2",
+      "subject": "Fix what the third review found"
+     },
+     {
+      "sha": "10b4f9c",
+      "subject": "Fix what the second review found"
+     },
+     {
+      "sha": "984063d",
+      "subject": "Implement the fixes from CODE_REVIEW.md"
+     },
+     {
+      "sha": "d10d8e4",
+      "subject": "Fix the restore button's alignment"
+     },
+     {
+      "sha": "f033191",
+      "subject": "Rework storage, import, calculators and screens from the code review"
+     }
+    ]
+   },
    {
     "version": null,
     "date": "2026-11-25",
