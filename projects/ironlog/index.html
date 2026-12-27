@@ -88,6 +88,7 @@
               <li><b>Set by set.</b> Weight and reps with RPE or a percentage of your max, per-set gear and notes, from a 47-lift exercise library plus your own.</li>
               <li><b>How you came in.</b> Readiness meters for sleep, motivation, hydration, calories, protein and stimulants.</li>
               <li><b>Session timing.</b> Start and end times are tracked for you, or you enter the duration by hand.</li>
+              <li><b>Undo a slip.</b> Remove a set by mistake and you have a few seconds to take it back. Meals and foods work the same way.</li>
             </ul>
           </section>
           <section class="chapter" aria-labelledby="ch-2">
@@ -125,15 +126,16 @@
             <h3 class="chapter__h" id="ch-5">Your data stays yours</h3>
             <p class="chapter__story">There is no account and no server, so keeping the data safe is entirely the app&#39;s job.</p>
             <ul class="chapter__points">
+              <li><b>Back up to one file.</b> Backup and restore saves everything to a file you keep. Restoring it, on this device or a new one, can add what&#39;s missing or replace everything.</li>
               <li><b>Switch kg and lb freely.</b> Weights are stored in kilograms and converted for display, so changing units never rewrites your history.</li>
               <li><b>Your old data comes along.</b> On first load it offers to import data from the older single-file version, and it never deletes the original.</li>
-              <li><b>It tells you when saving fails.</b> If the browser refuses to store data, in private mode or with full storage, a banner says so instead of failing silently.</li>
+              <li><b>It tells you when saving fails.</b> If the browser refuses to store data, in private mode or with full storage, a banner names what isn&#39;t saved yet and lets you retry or download it.</li>
             </ul>
           </section>
           </div>
           <h2 class="p-h" id="start">Get started</h2>
           <div class="start">
-            <p class="start__intro">Ironlog runs in the browser, on a phone or a computer, with no account and nothing to install. Your data stays in that browser.</p>
+            <p class="start__intro">Ironlog runs in the browser, on a phone or a computer, with no account and nothing to install. Your data stays in that browser, so download a backup now and then.</p>
             <ol class="start__steps">
               <li><b>Open the app.</b> Go to <code>ironlog.thebarbellengineer.com</code>. On a phone, add it to your home screen.</li>
               <li><b>Set your maxes.</b> Enter your squat, bench and deadlift one-rep maxes, so percentage-based sets work out their weights.</li>
@@ -153,12 +155,12 @@
               <li><b>Say so when saving fails.</b> If the browser refuses to store data, in private mode or with full storage, a banner says so instead of failing silently.</li>
             </ul>
             <h3 class="story__h">How it's tested</h3>
-            <p>Unit tests cover the plate solver, the food maths, the statistics behind every chart, reading a nutrition label and the import from the old build. Every build runs the TypeScript typecheck first.</p>
+            <p>Unit tests cover the plate solver, the food maths, the statistics behind every chart, reading a nutrition label, saving and merging your data, and the import from the old build. A second suite uses the app in a real browser, and both run on every pull request.</p>
             <h3 class="story__h">Where it stands</h3>
             <p>In use for my own training. The workout, plates and food tabs are all rebuilt.</p>
           </div>
           <h2 class="p-h">Made with</h2>
-          <ul class="stack"><li>React</li><li>TypeScript</li><li>Vite</li><li>localStorage</li></ul>
+          <ul class="stack"><li>React</li><li>TypeScript</li><li>Vite</li><li>IndexedDB</li></ul>
         </section>
         <aside class="p-side">
         <section class="p-side__block" aria-labelledby="act-h">
