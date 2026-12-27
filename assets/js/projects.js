@@ -65,8 +65,9 @@
           story: 'More agents only help if they stay out of each other\'s way. Two of them editing the same file is how you lose an afternoon. So each agent can work in its own lane, and the app warns you long before a merge goes wrong.',
           points: [
             ['Each agent gets its own lane.', 'A lane is a separate git worktree and branch, so agents can\'t overwrite each other\'s files. Switch it on per workspace. Claude, Codex, Gemini, Grok and Muse agents can all have one, and several agents can share a lane when they work on the same thing.'],
-            ['Collisions show up before they hurt.', 'A chip on each card shows its branch and changes. It turns amber when two lanes touch the same file and red when they would conflict, and the agent is warned too. Once the work has shipped, it says "merged".'],
+            ['Collisions show up before they hurt.', 'A chip on each card shows its branch and changes. It turns amber when two lanes touch the same file and red when they would conflict, and the agent is warned too. Once the work has shipped, it turns purple and says "merged".'],
             ['Every lane gets a review.', 'Before a lane marks its work Task done, a second AI reviews it, GPT-6.2-Sol at high effort unless you pick your own reviewers for the workspace or for one agent. AI Hive then confirms the review covered exactly the flagged files. If it can\'t, the lane gets a question mark and waits.'],
+            ['Read every change yourself.', 'View changes shows what a lane did the way a GitHub pull request would: a file tree, line numbers, syntax colours and the changed words marked, unified or side by side. Search it, and tick files off as you read them.'],
             ['One click to ship, or none.', 'Finished lanes turn green. Click Ship finished lanes, and an integrator agent merges them, runs the tests, gets a code review, fixes what it finds and merges one pull request. Or turn on Auto-ship, hand out tasks and walk away: once the lanes are done and stay done for a minute, the integrator ships them. It\'s off until you turn it on.'],
             ['A shared board.', 'Agents post what they\'re working on to a board they can all read, so they split the work instead of doing it twice.']
           ]
@@ -76,11 +77,12 @@
           story: 'Usage limits used to end my evenings. I\'d hit one at 11 p.m., and the work sat there until I typed "continue" the next morning. Now a limit is just a pause.',
           points: [
             ['Your budget, always in view.', 'Pills in the top bar show Claude\'s 5-hour and 7-day usage, Codex, Gemini, Grok and Muse, with the time each one resets. They turn red at 85%, and shrink to a compact form on a small screen.'],
-            ['A second login when one runs dry.', 'Add more than one account per AI and see each login\'s plan and usage. When an agent runs out, AI Hive offers to move it to a login that still has room, with the same model, and it carries on in its own conversation. It can move back by itself once its own limit resets.'],
-            ['Auto-continue after a limit.', 'When the limit resets, each stopped agent picks up on its own. It checks your usage first, so it doesn\'t walk straight into the same wall. A code review cut off by a limit runs again too.'],
+            ['A second login when one runs dry.', 'Add more than one account per AI and see each login\'s plan and usage. When a Claude or Codex agent runs out, AI Hive moves it to a login that still has room, on the same model if that login has it, and it carries on in its own conversation. The card says where it went and why. You can have it ask you first, or move the agent back once its own limit resets.'],
+            ['Auto-continue after a limit.', 'When the limit resets, each stopped agent picks up on its own. It checks your usage first, so it doesn\'t walk straight into the same wall. If the PC was off by then, the agent carries on at the next launch. A code review cut off by a limit runs again too.'],
             ['Scheduled messages.', 'Queue a prompt to send later, for example right after a reset.'],
             ['Pick it up from your phone.', 'Remote control hands a Claude or Gemini conversation to your phone or browser while the card keeps running at home.'],
-            ['An awake PC and free memory.', 'One switch stops Windows from sleeping while agents work. Idle agents go to sleep instead and hand their memory back, then wake in the same conversation with a click.']
+            ['Where the tokens went.', 'Token usage reads Claude Code\'s and Codex\'s own transcripts for the last 7, 30 or 90 days and charts them by day, model or effort, with what the same work would have cost at API prices.'],
+            ['An awake PC and free memory.', 'One switch stops Windows from sleeping while agents work. Idle agents go to sleep instead and hand their memory back, then wake in the same conversation with a click. They stay asleep through a restart too.']
           ]
         },
         {
@@ -100,6 +102,7 @@
           points: [
             ['Four themes.', 'From dark parchment and gold to a green-phosphor CRT, switched live.'],
             ['Fonts for your eyes.', 'Pick a terminal font or load your own, adjust the letter spacing, and turn on Bionic reading if bold word starts help you keep your place.'],
+            ['Your own defaults.', 'New agents can open on the type, model, effort and mode you use most.'],
             ['Your own sounds.', 'Replace any chime with a WAV or MP3.']
           ]
         }
@@ -120,7 +123,8 @@
           ['Session data is never only in memory.', 'Adding or removing an agent saves at once, saves are atomic (a temp file, then a rename) and a failed load keeps the old file as a backup instead of deleting it. Each rule has a regression test, and the README traces several of them to sessions where agents were lost.'],
           ['One copy at a time, enforced by Windows.', 'A named mutex refuses a second launch, so two copies can never overwrite each other\'s session file.'],
           ['Closing a card kills everything it started.', 'Each card\'s processes run in a Windows Job Object, so a shell\'s grandchildren die with it, even if the app itself crashes.'],
-          ['You decide when work ships.', 'Early versions merged finished lanes as soon as an agent flagged them. Now a lane only marks its work done after a code review, and AI Hive checks that review before the lane counts. Nothing merges until you click Ship, or until you turn on Auto-ship yourself.']
+          ['You decide when work ships.', 'Early versions merged finished lanes as soon as an agent flagged them. Now a lane only marks its work done after a code review, and AI Hive checks that review before the lane counts. Nothing merges until you click Ship, or until you turn on Auto-ship yourself.'],
+          ['Redraw only what changed.', 'With several agents printing at once, repainting every card in full made the window stutter. Now a card repaints only the rows that changed, and terminal output is processed about twice as fast as before.']
         ],
         testing: 'A smoke suite of {checks} checks drives the real app headlessly, with real child processes, in up to {workers|word} parallel workers. One end-to-end test talks to a live Claude Code agent, closes the app, reopens it and checks that the same conversation comes back on the same card, which is exactly where data used to get lost.',
         status: 'In daily use. I run all my projects from it, this site included, and new versions ship several times a week.'
@@ -156,7 +160,7 @@
           title: 'Read it in print',
           story: 'Signs, menus and screens use printed kana, and a few of them look different from the handwritten form. So reading has its own track, built around the shapes you\'ll actually meet.',
           points: [
-            ['A reading quiz, either way round.', 'See a printed kana or word and give its reading, or see the reading and pick the kana, by multiple choice or by typing. Words can test the meaning too.'],
+            ['A reading quiz.', 'See a printed kana or word and give its reading, by multiple choice or by typing. Words can test the meaning too.'],
             ['Flashcards with audio.', 'Flip a printed card to reveal its reading, meaning and pronunciation, with an optional field to type the reading.'],
             ['"Looks different in print."', 'さ, き and り join their strokes in print but not by hand. Wherever one is on screen, a chip shows both forms side by side.']
           ]
@@ -198,7 +202,7 @@
           ['Contracts before parallel work.', 'Each phase started with a fixed design document and domain types, and then three or four workstreams built against it at once. Phase 3\'s four workstreams went green on the first integration build.']
         ],
         testing: '{tests} unit tests across {testFiles} files. After Phase 2 and again after Phase 3, two independent review agents went through the code, and both rounds came back with no blocking defects. The live database migrations were checked on a real Pixel 7 running Android 16.',
-        status: 'Version {version} is out as a downloadable APK, with all of hiragana and katakana, a reading track and {words} words.'
+        status: 'Version {version} is out as a downloadable APK, with all of hiragana and katakana, a reading track and {words} words. The next version is in the works, with a cleaner look, clearer screens, long words shown in full and a reading quiz that also runs from the reading to the kana.'
       },
       stack: ['Kotlin', 'Jetpack Compose', 'Room', 'ML Kit Digital Ink', 'Gradle'],
       links: [['Download the APK', GH + 'HiraKataQuest/releases/latest/download/HiraKataQuest.apk'], ['Source on GitHub', GH + 'HiraKataQuest']]
@@ -245,9 +249,10 @@
           title: 'Made for long sessions',
           story: 'A big canvas takes hours, so the small things matter.',
           points: [
-            ['Mouse, touch or gamepad.', 'Full gamepad support with remappable buttons, pinch-zoom on touch, and pan and zoom everywhere.'],
+            ['Mouse, touch, keyboard or gamepad.', 'Full gamepad support with remappable buttons, pinch-zoom on touch, and pan and zoom everywhere.'],
+            ['Your progress is safe.', 'If a save doesn\'t go through, the game says so and lets you try again. Two open tabs can\'t quietly overwrite each other, and resetting or importing keeps a copy of what you had.'],
             ['Your colours, your music.', 'Recolour the whole interface, adjust the music and set a default difficulty.'],
-            ['Loads instantly.', 'Every canvas ships already generated, so the only wait is a short animation of the puzzle being built.'],
+            ['Loads instantly.', 'Every canvas ships already generated, so the only wait is a short animation of the puzzle being built, and you can turn that off.'],
             ['No install.', 'The game and its puzzle generator live in one HTML file, next to the precomputed boards.']
           ]
         }
@@ -355,7 +360,8 @@
           points: [
             ['Set by set.', 'Weight and reps with RPE or a percentage of your max, per-set gear and notes, from a {lifts}-lift exercise library plus your own.'],
             ['How you came in.', 'Readiness meters for sleep, motivation, hydration, calories, protein and stimulants.'],
-            ['Session timing.', 'Start and end times are tracked for you, or you enter the duration by hand.']
+            ['Session timing.', 'Start and end times are tracked for you, or you enter the duration by hand.'],
+            ['Undo a slip.', 'Remove a set by mistake and you have a few seconds to take it back. Meals and foods work the same way.']
           ]
         },
         {
@@ -389,14 +395,15 @@
           title: 'Your data stays yours',
           story: 'There is no account and no server, so keeping the data safe is entirely the app\'s job.',
           points: [
+            ['Back up to one file.', 'Backup and restore saves everything to a file you keep. Restoring it, on this device or a new one, can add what\'s missing or replace everything.'],
             ['Switch kg and lb freely.', 'Weights are stored in kilograms and converted for display, so changing units never rewrites your history.'],
             ['Your old data comes along.', 'On first load it offers to import data from the older single-file version, and it never deletes the original.'],
-            ['It tells you when saving fails.', 'If the browser refuses to store data, in private mode or with full storage, a banner says so instead of failing silently.']
+            ['It tells you when saving fails.', 'If the browser refuses to store data, in private mode or with full storage, a banner names what isn\'t saved yet and lets you retry or download it.']
           ]
         }
       ],
       start: {
-        intro: 'Ironlog runs in the browser, on a phone or a computer, with no account and nothing to install. Your data stays in that browser.',
+        intro: 'Ironlog runs in the browser, on a phone or a computer, with no account and nothing to install. Your data stays in that browser, so download a backup now and then.',
         steps: [
           ['Open the app.', 'Go to `ironlog.thebarbellengineer.com`. On a phone, add it to your home screen.'],
           ['Set your maxes.', 'Enter your squat, bench and deadlift one-rep maxes, so percentage-based sets work out their weights.'],
@@ -413,10 +420,10 @@
           ['Parity you can check.', 'Every class in the original stylesheet was diffed against the new code. 17 are unused, and all 17 were already dead in the original.'],
           ['Say so when saving fails.', 'If the browser refuses to store data, in private mode or with full storage, a banner says so instead of failing silently.']
         ],
-        testing: 'Unit tests cover the plate solver, the food maths, the statistics behind every chart, reading a nutrition label and the import from the old build. Every build runs the TypeScript typecheck first.',
+        testing: 'Unit tests cover the plate solver, the food maths, the statistics behind every chart, reading a nutrition label, saving and merging your data, and the import from the old build. A second suite uses the app in a real browser, and both run on every pull request.',
         status: 'In use for my own training. The workout, plates and food tabs are all rebuilt.'
       },
-      stack: ['React', 'TypeScript', 'Vite', 'localStorage'],
+      stack: ['React', 'TypeScript', 'Vite', 'IndexedDB'],
       links: [['Open the app', 'https://ironlog.thebarbellengineer.com/'], ['Source on GitHub', GH + 'lifting-app']]
     },
     vinted: {
