@@ -4,46 +4,42 @@
  "url": "https://github.com/MolnarMario/ai-hive",
  "branch": "main",
  "created": "2026-07-05",
- "pushed": "2026-12-27",
- "commits": 1748,
+ "pushed": "2026-12-28",
+ "commits": 1825,
  "firstCommit": "2026-07-05",
  "lastCommit": {
-  "sha": "234b2d6",
-  "date": "2026-12-27",
-  "subject": "Merge pull request #174 from MolnarMario/integrate/2026-12-27-diff-viewer-codex-limits"
+  "sha": "3d7f4b2",
+  "date": "2026-12-28",
+  "subject": "Merge pull request #180 from MolnarMario/integrate/2026-12-28-shadow-splash"
  },
  "recent": [
   {
-   "sha": "b84d0c5",
-   "date": "2026-12-27",
-   "subject": "README: 6772 checks"
+   "sha": "cba994a",
+   "date": "2026-12-28",
+   "subject": "README: 6948 checks"
   },
   {
-   "sha": "5bd6012",
-   "date": "2026-12-27",
-   "subject": "Fixes from the code review of the merged lanes"
+   "sha": "aad8753",
+   "date": "2026-12-28",
+   "subject": "Missing-folder check: count only the GUI thread's looks"
   },
   {
-   "sha": "09e69db",
-   "date": "2026-12-27",
-   "subject": "Version 0.84.0: GitHub-style View changes, Codex usage-limit cut-offs"
+   "sha": "ab3aa17",
+   "date": "2026-12-28",
+   "subject": "Update splash: a busy updater that names no version stops saying \"checking\""
   },
   {
-   "sha": "4f9fa0d",
-   "date": "2026-12-27",
-   "subject": "Codex usage-limit cut-offs are read from the conversation file"
+   "sha": "26763d1",
+   "date": "2026-12-28",
+   "subject": "Version 0.86.4: update window wording, fullscreen header shadow"
   },
   {
-   "sha": "099001e",
-   "date": "2026-12-27",
-   "subject": "A second Codex cut-off in the same window is filed and survives a restart"
+   "sha": "6be12b5",
+   "date": "2026-12-28",
+   "subject": "Update splash wording ready to ship"
   }
  ],
  "weeks": [
-  [
-   "2026-06-29",
-   3
-  ],
   [
    "2026-07-06",
    14
@@ -142,12 +138,16 @@
   ],
   [
    "2026-12-21",
-   63
+   127
+  ],
+  [
+   "2026-12-28",
+   13
   ]
  ],
  "facts": {
-  "pyLines": 138870,
-  "checks": 6772,
+  "pyLines": 141848,
+  "checks": 6948,
   "workers": 8
  },
  "log": {
@@ -157,6 +157,48 @@
    "url": "https://github.com/MolnarMario/ai-hive/blob/main/CHANGELOG.md"
   },
   "entries": [
+   {
+    "version": "0.86.4",
+    "date": "2026-12-28",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>The update window at startup says \"checking for updates\" and names the version\nonce it knows it is installing a newer one. A CLI that stays busy without\nnaming a version says it is still working. Each row ends on the version that\nis up to date. Before, some CLIs said \"installing, this can take a while\" on\nevery launch, even with nothing to install.</li>\n<li>In fullscreen, the header that slides in casts a shadow, so the agent cards\nfade out beneath it.</li>\n</ul>"
+   },
+   {
+    "version": "0.86.3",
+    "date": "2026-12-27",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>Holding Esc now does the same as tapping it, however long you hold it. Before,\na long press could close a window and then interrupt the agent behind it, or\nclose a second window.</li>\n<li>In fullscreen, a gold line separates the header that slides in from the\nagent cards under it.</li>\n</ul>"
+   },
+   {
+    "version": "0.86.2",
+    "date": "2026-12-27",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>The button that opened a window now closes it too: Log, Map, the \"?\" beside\nLanes, Keyboard shortcuts, Accounts and Integrations, and the token history.\nBefore, a second click only brought the window forward. If you minimized the\nwindow, the button brings it back.</li>\n<li>Ctrl+Shift+L closes the event log as well as opening it, also from inside the\nlog.</li>\n<li>Esc closes the event log, the agent map and the notice that a lane was kept.\nIn the event log, Esc clears your search first.</li>\n<li>Clicking Layout, or the event log's workspace filter, while its list is open\nnow closes the list. Before, it closed and opened again.</li>\n</ul>"
+   },
+   {
+    "version": "0.86.1",
+    "date": "2026-12-27",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>Keep the PC awake now keeps the screen on too, so Windows no longer turns it\noff or locks the PC because you are away. You come back to the PC as you left\nit. This applies at once if the switch is already on, also on battery: anyone\nnear the PC can use it, so press Win+L when you want it locked. Before, the\nscreen went dark and locked on its usual timer.</li>\n</ul>"
+   },
+   {
+    "version": "0.86.0",
+    "date": "2026-12-27",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>Claude cards keep their scrollback after you resize them on a busy PC.\nBefore, the wheel and the scrollbar could stop working, with only about\none screen of the conversation left, until the next resize.</li>\n<li>The startup check now covers Muse too and shows its version. A newer Muse\ndownloads in the background, so AI Hive's start does not wait for it.</li>\n<li>When Codex's sandbox can't start on the login you picked for reviews, the\nreview no longer moves to a login that lacks the reviewer's model. The\nmessage now says which login failed and how to fix it, also when setting up\none Codex login undid the setup of another.</li>\n</ul>"
+   },
+   {
+    "version": "0.85.0",
+    "date": "2026-12-27",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>Claude cards show a small box beside the context percentage that says\nwhether the conversation is still cached. An X in it means your next\nmessage re-reads all of it and uses more of your limit. Hover it to see\nwhy, or turn it off with Cache status in Options.</li>\n<li>Opening a workspace takes you back to the agent you last used there,\ninstead of the first one.</li>\n<li>Keep the PC awake keeps working after you close the lid or put the PC to\nsleep. Before, the PC could fall asleep on its own afterwards although the\nswitch was still on.</li>\n<li>Messages AI Hive types into a Codex agent are sent again. With recent\nCodex versions the text could stay in the input box.</li>\n<li>Ship finished lanes can be clicked right after a /clear: the request goes\nin once the integrator's prompt is ready. The lane chip's menu also stays\nup to date while it is open.</li>\n<li>The question sound rings only for a question that is still waiting for\nyou.</li>\n<li>Reviews are more pragmatic: reviewers report only what affects real users,\nfindings an agent decided to ignore stay ignored, and later rounds look\nonly at what changed.</li>\n<li>Fixed a crash in the part of AI Hive that records when its window hangs.</li>\n<li>Smoother with long Claude conversations: AI Hive reads only what was added\nto them, and no longer in a way that holds up the window.</li>\n</ul>"
+   },
    {
     "version": "0.84.0",
     "date": "2026-12-27",
