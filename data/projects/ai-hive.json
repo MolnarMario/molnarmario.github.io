@@ -5,38 +5,38 @@
  "branch": "main",
  "created": "2026-07-05",
  "pushed": "2026-12-29",
- "commits": 1879,
+ "commits": 1897,
  "firstCommit": "2026-07-05",
  "lastCommit": {
-  "sha": "c7e676b",
+  "sha": "61e544f",
   "date": "2026-12-29",
-  "subject": "Merge pull request #185 from MolnarMario/integrate/2026-12-29-hive-plans"
+  "subject": "Merge pull request #186 from MolnarMario/integrate/2026-12-29-stages-planner"
  },
  "recent": [
   {
-   "sha": "2a7ebcf",
+   "sha": "c889230",
    "date": "2026-12-29",
-   "subject": "README: 7768 checks"
+   "subject": "README: 8061 checks"
   },
   {
-   "sha": "405c7e8",
+   "sha": "f44ab5e",
    "date": "2026-12-29",
-   "subject": "Plan tests: a held assignment is waited for, as the app does"
+   "subject": "Fixes from the integration review: stage approvals and Replace integrator"
   },
   {
-   "sha": "0e5b005",
+   "sha": "3a3512c",
    "date": "2026-12-29",
-   "subject": "Showing an agent works while another card is maximized"
+   "subject": "Version 0.89.0: Ship in stages, a Planner and its Collaborators"
   },
   {
-   "sha": "072ac85",
+   "sha": "5eab620",
    "date": "2026-12-29",
-   "subject": "Version 0.88.0: Hive Plans"
+   "subject": "A lane a stage still has to ship gets no role"
   },
   {
-   "sha": "2601662",
+   "sha": "8b110e5",
    "date": "2026-12-29",
-   "subject": "Hive Plans: a start that was not saved stays off, and the integrator's own mode counts"
+   "subject": "Planner and Collaborators: reviewed"
   }
  ],
  "weeks": [
@@ -142,12 +142,12 @@
   ],
   [
    "2026-12-28",
-   67
+   85
   ]
  ],
  "facts": {
-  "pyLines": 157606,
-  "checks": 7768,
+  "pyLines": 165543,
+  "checks": 8061,
   "workers": 8
  },
  "log": {
@@ -157,6 +157,13 @@
    "url": "https://github.com/MolnarMario/ai-hive/blob/main/CHANGELOG.md"
   },
   "entries": [
+   {
+    "version": "0.89.0",
+    "date": "2026-12-29",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>Ship in stages: when lanes build on each other, approve the order once under\nAuto-ship on the integrator's lane chip. Each group of lanes ships as one pull\nrequest, after the group before it is merged, and the last one switches\nAuto-ship off. AI Hive can propose the groups from your scheduled messages.</li>\n<li>A stage never ships without all of its lanes. Newer work, an edited message, a\nclosed lane or another integrator holds it and says why, and the integrator's\nchip shows how far it is.</li>\n<li>A Planner: make any agent of a workspace its Planner from the card's menu, in\nthe same folder and conversation. It asks you about the open choices and writes\nthe plans, and builds nothing.</li>\n<li>Collaborators: let other models read a plan's draft once, side by side, before\nyou approve it. The Planner gets their advice and settles with you what changes\nthe plan. You pick the models, and they can't change files.</li>\n<li>Replace integrator moves the role to another agent in one step. The old one\nkeeps its lane and conversation.</li>\n<li>Validate plan in the Plans window checks a plan file without importing it.</li>\n<li>File links in Codex cards open when they stand at the end of a sentence, when\nCodex breaks the path over two lines, and when they name a range of lines. A\npath copied from two lines no longer gets a space in it.</li>\n</ul>"
+   },
    {
     "version": "0.88.0",
     "date": "2026-12-29",
