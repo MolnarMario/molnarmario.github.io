@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>AI Hive | Mario Molnar</title>
-  <meta name="description" content="Somewhere around the fifth project, I had five terminals open and no idea which agent was waiting on me. AI Hive puts every coding agent in one window, tells you which one needs you, and keeps them from overwriting each other&#39;s work.">
+  <meta name="description" content="Somewhere around the fifth project, I had five terminals open and no idea which agent was waiting on me. AI Hive puts every coding agent in one window, tells you which one needs you, keeps them from overwriting each other&#39;s work, and can take them through a whole plan while you&#39;re away.">
   <meta name="theme-color" content="#f5f5f4">
   <meta property="og:type" content="website">
   <meta property="og:title" content="AI Hive | Mario Molnar">
-  <meta property="og:description" content="Somewhere around the fifth project, I had five terminals open and no idea which agent was waiting on me. AI Hive puts every coding agent in one window, tells you which one needs you, and keeps them from overwriting each other&#39;s work.">
+  <meta property="og:description" content="Somewhere around the fifth project, I had five terminals open and no idea which agent was waiting on me. AI Hive puts every coding agent in one window, tells you which one needs you, keeps them from overwriting each other&#39;s work, and can take them through a whole plan while you&#39;re away.">
   <meta property="og:url" content="https://thebarbellengineer.com/projects/ai-hive/">
   <meta property="og:image" content="https://thebarbellengineer.com/assets/img/og.png?v=2">
   <link rel="canonical" href="https://thebarbellengineer.com/projects/ai-hive/">
@@ -61,7 +61,7 @@
         <nav aria-label="Breadcrumb"><ol class="crumbs"><li><a href="/#work">Work</a></li><li aria-current="page">AI Hive</li></ol></nav>
         <p class="tag">Windows desktop app</p>
         <h1 class="p-title">AI Hive</h1>
-        <p class="p-lede">Somewhere around the fifth project, I had five terminals open and no idea which agent was waiting on me. AI Hive puts every coding agent in one window, tells you which one needs you, and keeps them from overwriting each other&#39;s work.</p>
+        <p class="p-lede">Somewhere around the fifth project, I had five terminals open and no idea which agent was waiting on me. AI Hive puts every coding agent in one window, tells you which one needs you, keeps them from overwriting each other&#39;s work, and can take them through a whole plan while you&#39;re away.</p>
         <div class="p-actions">
           <a class="btn btn--primary" href="https://github.com/MolnarMario/ai-hive" target="_blank" rel="noopener">Source on GitHub <span aria-hidden="true">&nearr;</span></a>
           <a class="btn btn--ghost" href="#start">Get started</a>
@@ -124,7 +124,7 @@
       <div class="p-cols wrap">
         <section class="p-main" aria-labelledby="feat-h">
           <h2 class="p-h" id="feat-h">What it does</h2>
-          <p class="feat-intro">Six problems I kept running into, and what the app does about each, most important first.</p>
+          <p class="feat-intro">Seven problems I kept running into, and what the app does about each, most important first.</p>
           <div class="chapters">
           <section class="chapter" aria-labelledby="ch-1">
             <p class="chapter__n">01</p>
@@ -134,7 +134,7 @@
               <li><b>One grid, real terminals.</b> Every card is a real Windows console running Claude Code, Codex, Gemini, Grok, Muse Code or a plain shell, so each tool behaves exactly as it does on its own. Projects sit in the sidebar as workspaces.</li>
               <li><b>A status light for every project.</b> The sidebar badge pulses amber while an agent works, stays green when they&#39;re idle, turns red on a crash and goes grey when nothing runs. The taskbar icon counts the busy ones.</li>
               <li><b>A &quot;?&quot; and a chime when an agent needs you.</b> You hear it from another window, and the waiting card is marked, so a question never sits unanswered for an hour. <code>Ctrl+Shift+J</code> jumps to the next agent that needs you, in any workspace.</li>
-              <li><b>Each card says what it&#39;s doing.</b> The header shows the conversation title, the model, effort and mode, and how full the context window is. It follows <code>/model</code> and <code>/effort</code> changes live.</li>
+              <li><b>Each card says what it&#39;s doing.</b> The header shows the conversation title, the model, effort and mode, and how full the context window is. It follows <code>/model</code> and <code>/effort</code> changes live. On Claude cards, a small box shows whether the conversation is still cached, so you know when your next message will use more of your limit.</li>
             </ul>
           </section>
           <section class="chapter" aria-labelledby="ch-2">
@@ -163,23 +163,38 @@
           </section>
           <section class="chapter" aria-labelledby="ch-4">
             <p class="chapter__n">04</p>
-            <h3 class="chapter__h" id="ch-4">It keeps working while you sleep</h3>
+            <h3 class="chapter__h" id="ch-4">Hand over a whole plan, not one task</h3>
+            <p class="chapter__story">Big jobs have an order. The screens need the data layer first, and the last task needs everything before it. Lanes let agents work side by side, but someone still had to wait for one piece to merge and then start the next, and that someone was me. Now the order is something you write down once.</p>
+            <ul class="chapter__points">
+              <li><b>Hive Plans.</b> Write a job down as stages and tasks, and a team of agents works through it while you&#39;re away. Each task gets its own agent, lane and code review. The integrator merges a stage as one pull request before the next stage starts.</li>
+              <li><b>A Planner that asks before it writes.</b> Make any agent in the workspace its Planner, in the same conversation. It reads the project, asks you about every open choice and writes the plan. It builds nothing itself.</li>
+              <li><b>Second opinions before any code.</b> Let other models read the draft once, side by side. These Collaborators can&#39;t change files. The Planner collects their advice and settles with you what should change the plan.</li>
+              <li><b>Nothing starts until you say so.</b> You read the plan and approve it, then click Start. Start stays off until everything the plan needs is in place, and tells you what is missing, such as an integrator or an agent that would stop to ask for permission.</li>
+              <li><b>Follow it, or change it on the way.</b> A board shows where every task stands, and the Plans button turns red when something needs you. Pause it, stop it after a stage, or approve a new version halfway through. It picks up where it was after a restart, and a report lists the results, pull requests and reviews.</li>
+              <li><b>Messages that wait for other agents.</b> No plan needed for a simple chain. Press <code>Ctrl+Shift+Enter</code>, choose When… and pick one or more lanes. Your message goes out once all of them, or any one, are merged, done and verified, or just committed. It never types over your draft and is never sent twice.</li>
+              <li><b>Ship in stages.</b> When lanes build on each other, approve the order once. Each group ships as one pull request after the group before it has merged, and never without all of its lanes. AI Hive can propose the groups from your scheduled messages.</li>
+            </ul>
+          </section>
+          <section class="chapter" aria-labelledby="ch-5">
+            <p class="chapter__n">05</p>
+            <h3 class="chapter__h" id="ch-5">It keeps working while you sleep</h3>
             <p class="chapter__story">Usage limits used to end my evenings. I&#39;d hit one at 11 p.m., and the work sat there until I typed &quot;continue&quot; the next morning. Now a limit is just a pause.</p>
             <ul class="chapter__points">
               <li><b>Your budget, always in view.</b> Pills in the top bar show Claude&#39;s 5-hour and 7-day usage, Codex, Gemini, Grok and Muse, with the time each one resets. They turn red at 85%, and shrink to a compact form on a small screen.</li>
               <li><b>A second login when one runs dry.</b> Add more than one account per AI and see each login&#39;s plan and usage. When a Claude or Codex agent runs out, AI Hive moves it to a login that still has room, on the same model if that login has it, and it carries on in its own conversation. The card says where it went and why. You can have it ask you first, or move the agent back once its own limit resets.</li>
               <li><b>Auto-continue after a limit.</b> When the limit resets, each stopped agent picks up on its own. It checks your usage first, so it doesn&#39;t walk straight into the same wall. If the PC was off by then, the agent carries on at the next launch. A code review cut off by a limit runs again too.</li>
-              <li><b>Scheduled messages.</b> Queue a prompt to send later, for example right after a reset.</li>
+              <li><b>Scheduled messages.</b> Queue a prompt to send in 20 minutes or at 03:30, for example right after a reset.</li>
               <li><b>Pick it up from your phone.</b> Remote control hands a Claude or Gemini conversation to your phone or browser while the card keeps running at home.</li>
               <li><b>Where the tokens went.</b> Token usage reads Claude Code&#39;s and Codex&#39;s own transcripts for the last 7, 30 or 90 days and charts them by day, model or effort, with what the same work would have cost at API prices.</li>
-              <li><b>An awake PC and free memory.</b> One switch stops Windows from sleeping while agents work. Idle agents go to sleep instead and hand their memory back, then wake in the same conversation with a click. They stay asleep through a restart too.</li>
+              <li><b>An awake PC and free memory.</b> One switch keeps the PC and its screen on while AI Hive is open. Idle agents can go to sleep and hand their memory back, then wake in the same conversation with a click. They stay asleep through a restart too.</li>
             </ul>
           </section>
-          <section class="chapter" aria-labelledby="ch-5">
-            <p class="chapter__n">05</p>
-            <h3 class="chapter__h" id="ch-5">Get around fast</h3>
+          <section class="chapter" aria-labelledby="ch-6">
+            <p class="chapter__n">06</p>
+            <h3 class="chapter__h" id="ch-6">Get around fast</h3>
             <p class="chapter__story">Once you run ten agents, finding things becomes the job. These are the parts I use all day without thinking about them.</p>
             <ul class="chapter__points">
+              <li><b>A whole team from one dialog.</b> When you add a workspace, pick an integrator, how many agents of each kind on which model and effort, and who reviews them. They all open in their own lanes, and you can save the team as your default.</li>
               <li><b>Search and history.</b> <code>Ctrl+F</code> searches an agent&#39;s whole conversation. The event log (<code>Ctrl+Shift+L</code>) shows what every agent did, and can filter to only what needs you.</li>
               <li><b>Keyboard first.</b> <code>Ctrl+T</code> opens a new agent, <code>Ctrl+Tab</code> moves between them, <code>Ctrl+Shift+Tab</code> between workspaces, <code>Ctrl+Up</code> maximizes one and <code>F11</code> hides everything but the grid.</li>
               <li><b>Layouts that fit.</b> Auto tiling, or any grid from 1×1 to 4×3. Drag cards to reorder them. Changing the layout never restarts an agent.</li>
@@ -187,9 +202,9 @@
               <li><b>Every computer in sync.</b> One click brings every workspace up to date with GitHub, so you can switch machines without asking each agent to pull.</li>
             </ul>
           </section>
-          <section class="chapter" aria-labelledby="ch-6">
-            <p class="chapter__n">06</p>
-            <h3 class="chapter__h" id="ch-6">Make it yours</h3>
+          <section class="chapter" aria-labelledby="ch-7">
+            <p class="chapter__n">07</p>
+            <h3 class="chapter__h" id="ch-7">Make it yours</h3>
             <p class="chapter__story">You&#39;ll look at it all day, so it should be comfortable to look at.</p>
             <ul class="chapter__points">
               <li><b>Four themes.</b> From dark parchment and gold to a green-phosphor CRT, switched live.</li>
@@ -207,7 +222,7 @@
               <li><b>Get the code.</b> <code>git clone https://github.com/MolnarMario/ai-hive</code></li>
               <li><b>Install it once.</b> In the new folder, run <code>python -m venv .venv</code> and then <code>.venv\Scripts\python.exe -m pip install -r requirements.txt</code>.</li>
               <li><b>Launch it.</b> Double-click <code>AI Hive.bat</code>. From then on, the app updates itself from GitHub.</li>
-              <li><b>Spend your first ten minutes.</b> Click + in the sidebar to add a workspace for a project folder, or paste a GitHub URL. Press <code>Ctrl+T</code>, pick Claude, set Count to 3 and give each agent a task. When you want them on separate branches, switch on Lanes in the workspace header.</li>
+              <li><b>Spend your first ten minutes.</b> Click + in the sidebar to add a workspace for a project folder, or paste a GitHub URL. Press <code>Ctrl+T</code>, pick Claude, set Count to 3 and give each agent a task. When you want them on separate branches, switch on Lanes in the workspace header. For a bigger job, add an integrator and click Plans in the same header.</li>
             </ol>
           </div>
           <h2 class="p-h">How it was built</h2>
@@ -218,7 +233,8 @@
               <li><b>Session data is never only in memory.</b> Adding or removing an agent saves at once, saves are atomic (a temp file, then a rename) and a failed load keeps the old file as a backup instead of deleting it. Each rule has a regression test, and the README traces several of them to sessions where agents were lost.</li>
               <li><b>One copy at a time, enforced by Windows.</b> A named mutex refuses a second launch, so two copies can never overwrite each other&#39;s session file.</li>
               <li><b>Closing a card kills everything it started.</b> Each card&#39;s processes run in a Windows Job Object, so a shell&#39;s grandchildren die with it, even if the app itself crashes.</li>
-              <li><b>You decide when work ships.</b> Early versions merged finished lanes as soon as an agent flagged them. Now a lane only marks its work done after a code review, and AI Hive checks that review before the lane counts. Nothing merges until you click Ship, or until you turn on Auto-ship yourself.</li>
+              <li><b>You decide when work ships.</b> Early versions merged finished lanes as soon as an agent flagged them. Now a lane only marks its work done after a code review, and AI Hive checks that review before the lane counts. Nothing merges until you click Ship, turn on Auto-ship or start a plan you approved.</li>
+              <li><b>Hive Plans was built in stages too.</b> It took seven tasks in four releases, 0.87.1 to 0.88.0. The first task fixed the plan format and the contracts between the parts, so the later ones could be built side by side. Nothing in the app opened a plan until the last one was in.</li>
               <li><b>Redraw only what changed.</b> With several agents printing at once, repainting every card in full made the window stutter. Now a card repaints only the rows that changed, and terminal output is processed about twice as fast as before.</li>
             </ul>
             <h3 class="story__h">How it's tested</h3>
