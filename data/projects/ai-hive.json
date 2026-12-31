@@ -4,46 +4,42 @@
  "url": "https://github.com/MolnarMario/ai-hive",
  "branch": "main",
  "created": "2026-07-05",
- "pushed": "2026-12-27",
- "commits": 1748,
+ "pushed": "2026-12-29",
+ "commits": 1897,
  "firstCommit": "2026-07-05",
  "lastCommit": {
-  "sha": "234b2d6",
-  "date": "2026-12-27",
-  "subject": "Merge pull request #174 from MolnarMario/integrate/2026-12-27-diff-viewer-codex-limits"
+  "sha": "61e544f",
+  "date": "2026-12-29",
+  "subject": "Merge pull request #186 from MolnarMario/integrate/2026-12-29-stages-planner"
  },
  "recent": [
   {
-   "sha": "b84d0c5",
-   "date": "2026-12-27",
-   "subject": "README: 6772 checks"
+   "sha": "c889230",
+   "date": "2026-12-29",
+   "subject": "README: 8061 checks"
   },
   {
-   "sha": "5bd6012",
-   "date": "2026-12-27",
-   "subject": "Fixes from the code review of the merged lanes"
+   "sha": "f44ab5e",
+   "date": "2026-12-29",
+   "subject": "Fixes from the integration review: stage approvals and Replace integrator"
   },
   {
-   "sha": "09e69db",
-   "date": "2026-12-27",
-   "subject": "Version 0.84.0: GitHub-style View changes, Codex usage-limit cut-offs"
+   "sha": "3a3512c",
+   "date": "2026-12-29",
+   "subject": "Version 0.89.0: Ship in stages, a Planner and its Collaborators"
   },
   {
-   "sha": "4f9fa0d",
-   "date": "2026-12-27",
-   "subject": "Codex usage-limit cut-offs are read from the conversation file"
+   "sha": "5eab620",
+   "date": "2026-12-29",
+   "subject": "A lane a stage still has to ship gets no role"
   },
   {
-   "sha": "099001e",
-   "date": "2026-12-27",
-   "subject": "A second Codex cut-off in the same window is filed and survives a restart"
+   "sha": "8b110e5",
+   "date": "2026-12-29",
+   "subject": "Planner and Collaborators: reviewed"
   }
  ],
  "weeks": [
-  [
-   "2026-06-29",
-   3
-  ],
   [
    "2026-07-06",
    14
@@ -142,12 +138,16 @@
   ],
   [
    "2026-12-21",
-   63
+   127
+  ],
+  [
+   "2026-12-28",
+   85
   ]
  ],
  "facts": {
-  "pyLines": 138870,
-  "checks": 6772,
+  "pyLines": 165543,
+  "checks": 8061,
   "workers": 8
  },
  "log": {
@@ -157,6 +157,90 @@
    "url": "https://github.com/MolnarMario/ai-hive/blob/main/CHANGELOG.md"
   },
   "entries": [
+   {
+    "version": "0.89.0",
+    "date": "2026-12-29",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>Ship in stages: when lanes build on each other, approve the order once under\nAuto-ship on the integrator's lane chip. Each group of lanes ships as one pull\nrequest, after the group before it is merged, and the last one switches\nAuto-ship off. AI Hive can propose the groups from your scheduled messages.</li>\n<li>A stage never ships without all of its lanes. Newer work, an edited message, a\nclosed lane or another integrator holds it and says why, and the integrator's\nchip shows how far it is.</li>\n<li>A Planner: make any agent of a workspace its Planner from the card's menu, in\nthe same folder and conversation. It asks you about the open choices and writes\nthe plans, and builds nothing.</li>\n<li>Collaborators: let other models read a plan's draft once, side by side, before\nyou approve it. The Planner gets their advice and settles with you what changes\nthe plan. You pick the models, and they can't change files.</li>\n<li>Replace integrator moves the role to another agent in one step. The old one\nkeeps its lane and conversation.</li>\n<li>Validate plan in the Plans window checks a plan file without importing it.</li>\n<li>File links in Codex cards open when they stand at the end of a sentence, when\nCodex breaks the path over two lines, and when they name a range of lines. A\npath copied from two lines no longer gets a space in it.</li>\n</ul>"
+   },
+   {
+    "version": "0.88.0",
+    "date": "2026-12-29",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>Hive Plans: write a job down as stages and tasks, and let a team of agents\nwork through it while you are away. Click Plans in the workspace header,\nbeside Reviewers. An agent asks you about the open choices and writes the\nplan, or you import a file. You read it and approve it, and nothing starts\nbefore you click Start.</li>\n<li>A started plan opens one agent per task in its own lane, has each one\nreviewed, and asks the integrator to merge a stage before the next one starts.\nThe Plans window shows it as a board, and the button turns red when something\nneeds you. Pause it, stop it after a stage, cancel it, or change it on the way.</li>\n<li>A plan goes on with its window closed and picks up where it was after a\nrestart. A report lists the results, pull requests, reviews and what is left.</li>\n<li>Start stays off until everything it needs is there, and says what is missing:\nan integrator, a CLI that would stop to ask for permission, a PC that may go\nto sleep.</li>\n<li>Clicking an agent in the sidebar or the Agent/File Map shows it even when\nanother agent's card is maximized. Before, it stayed hidden behind that card.</li>\n</ul>"
+   },
+   {
+    "version": "0.87.3",
+    "date": "2026-12-29",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>The last parts underneath Hive Plans: running a plan's tasks, keeping its\nprogress in your session so a restart can pick it up, and a report of the run.\nNone of it is in the app yet, so nothing looks or works differently.</li>\n</ul>"
+   },
+   {
+    "version": "0.87.2",
+    "date": "2026-12-29",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>More groundwork for Hive Plans: the board that will show a plan and its\nprogress, the checks that say whether a plan is ready to start, and the logic\nthat decides which task runs next. None of it is in the app yet, so nothing\nlooks or works differently.</li>\n</ul>"
+   },
+   {
+    "version": "0.87.1",
+    "date": "2026-12-29",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>Groundwork for Hive Plans, a way to write down a job in stages and have a team\nof agents work through it. This version only adds the parts underneath:\nnothing in the app looks or works differently yet.</li>\n</ul>"
+   },
+   {
+    "version": "0.87.0",
+    "date": "2026-12-28",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>Start an agent when another agent's work is ready. In the schedule window\n(Ctrl+Shift+Enter) pick When... and one or more lanes, all of them or any one:\nyour message goes out once their work is merged, marked done and verified, or\njust committed. For merged work, the agent's own lane is brought up to date\nfirst. The message never types over your draft, survives a restart and is\nnever sent twice: if AI Hive can't tell whether it went out, it asks you.</li>\n<li>New Workspace can start a whole team. Tick Lanes and pick an integrator, how\nmany agents of each CLI on which model and effort, and who reviews them, one\nsetup for all or one each. OK opens every agent in its own lane. Make this the\ndefault for new workspaces opens every later one with the same team.</li>\n<li>Codex and Grok agents get an effort picker, in New Agent too.</li>\n</ul>"
+   },
+   {
+    "version": "0.86.4",
+    "date": "2026-12-28",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>The update window at startup says \"checking for updates\" and names the version\nonce it knows it is installing a newer one. A CLI that stays busy without\nnaming a version says it is still working. Each row ends on the version that\nis up to date. Before, some CLIs said \"installing, this can take a while\" on\nevery launch, even with nothing to install.</li>\n<li>In fullscreen, the header that slides in casts a shadow, so the agent cards\nfade out beneath it.</li>\n</ul>"
+   },
+   {
+    "version": "0.86.3",
+    "date": "2026-12-27",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>Holding Esc now does the same as tapping it, however long you hold it. Before,\na long press could close a window and then interrupt the agent behind it, or\nclose a second window.</li>\n<li>In fullscreen, a gold line separates the header that slides in from the\nagent cards under it.</li>\n</ul>"
+   },
+   {
+    "version": "0.86.2",
+    "date": "2026-12-27",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>The button that opened a window now closes it too: Log, Map, the \"?\" beside\nLanes, Keyboard shortcuts, Accounts and Integrations, and the token history.\nBefore, a second click only brought the window forward. If you minimized the\nwindow, the button brings it back.</li>\n<li>Ctrl+Shift+L closes the event log as well as opening it, also from inside the\nlog.</li>\n<li>Esc closes the event log, the agent map and the notice that a lane was kept.\nIn the event log, Esc clears your search first.</li>\n<li>Clicking Layout, or the event log's workspace filter, while its list is open\nnow closes the list. Before, it closed and opened again.</li>\n</ul>"
+   },
+   {
+    "version": "0.86.1",
+    "date": "2026-12-27",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>Keep the PC awake now keeps the screen on too, so Windows no longer turns it\noff or locks the PC because you are away. You come back to the PC as you left\nit. This applies at once if the switch is already on, also on battery: anyone\nnear the PC can use it, so press Win+L when you want it locked. Before, the\nscreen went dark and locked on its usual timer.</li>\n</ul>"
+   },
+   {
+    "version": "0.86.0",
+    "date": "2026-12-27",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>Claude cards keep their scrollback after you resize them on a busy PC.\nBefore, the wheel and the scrollbar could stop working, with only about\none screen of the conversation left, until the next resize.</li>\n<li>The startup check now covers Muse too and shows its version. A newer Muse\ndownloads in the background, so AI Hive's start does not wait for it.</li>\n<li>When Codex's sandbox can't start on the login you picked for reviews, the\nreview no longer moves to a login that lacks the reviewer's model. The\nmessage now says which login failed and how to fix it, also when setting up\none Codex login undid the setup of another.</li>\n</ul>"
+   },
+   {
+    "version": "0.85.0",
+    "date": "2026-12-27",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>Claude cards show a small box beside the context percentage that says\nwhether the conversation is still cached. An X in it means your next\nmessage re-reads all of it and uses more of your limit. Hover it to see\nwhy, or turn it off with Cache status in Options.</li>\n<li>Opening a workspace takes you back to the agent you last used there,\ninstead of the first one.</li>\n<li>Keep the PC awake keeps working after you close the lid or put the PC to\nsleep. Before, the PC could fall asleep on its own afterwards although the\nswitch was still on.</li>\n<li>Messages AI Hive types into a Codex agent are sent again. With recent\nCodex versions the text could stay in the input box.</li>\n<li>Ship finished lanes can be clicked right after a /clear: the request goes\nin once the integrator's prompt is ready. The lane chip's menu also stays\nup to date while it is open.</li>\n<li>The question sound rings only for a question that is still waiting for\nyou.</li>\n<li>Reviews are more pragmatic: reviewers report only what affects real users,\nfindings an agent decided to ignore stay ignored, and later rounds look\nonly at what changed.</li>\n<li>Fixed a crash in the part of AI Hive that records when its window hangs.</li>\n<li>Smoother with long Claude conversations: AI Hive reads only what was added\nto them, and no longer in a way that holds up the window.</li>\n</ul>"
+   },
    {
     "version": "0.84.0",
     "date": "2026-12-27",
