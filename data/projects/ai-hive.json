@@ -4,39 +4,39 @@
  "url": "https://github.com/MolnarMario/ai-hive",
  "branch": "main",
  "created": "2026-07-05",
- "pushed": "2026-12-29",
- "commits": 1897,
+ "pushed": "2027-01-01",
+ "commits": 1925,
  "firstCommit": "2026-07-05",
  "lastCommit": {
-  "sha": "61e544f",
-  "date": "2026-12-29",
-  "subject": "Merge pull request #186 from MolnarMario/integrate/2026-12-29-stages-planner"
+  "sha": "990074c",
+  "date": "2027-01-01",
+  "subject": "Merge pull request #188 from MolnarMario/integrate/2027-01-01-planner-chat"
  },
  "recent": [
   {
-   "sha": "c889230",
-   "date": "2026-12-29",
-   "subject": "README: 8061 checks"
+   "sha": "cad7819",
+   "date": "2027-01-01",
+   "subject": "README: 8178 checks"
   },
   {
-   "sha": "f44ab5e",
-   "date": "2026-12-29",
-   "subject": "Fixes from the integration review: stage approvals and Replace integrator"
+   "sha": "365c1ba",
+   "date": "2027-01-01",
+   "subject": "Fix from the fifth integration review: a run is noted on its draft"
   },
   {
-   "sha": "3a3512c",
-   "date": "2026-12-29",
-   "subject": "Version 0.89.0: Ship in stages, a Planner and its Collaborators"
+   "sha": "9652fe5",
+   "date": "2027-01-01",
+   "subject": "Fix from the fourth integration review: opening another final plan"
   },
   {
-   "sha": "5eab620",
-   "date": "2026-12-29",
-   "subject": "A lane a stage still has to ship gets no role"
+   "sha": "430db53",
+   "date": "2027-01-01",
+   "subject": "Fix from the third integration review: which plan is the running one"
   },
   {
-   "sha": "8b110e5",
-   "date": "2026-12-29",
-   "subject": "Planner and Collaborators: reviewed"
+   "sha": "d95bf4b",
+   "date": "2027-01-01",
+   "subject": "Fixes from the second integration review: two plans in one chat"
   }
  ],
  "weeks": [
@@ -142,12 +142,12 @@
   ],
   [
    "2026-12-28",
-   85
+   113
   ]
  ],
  "facts": {
-  "pyLines": 165543,
-  "checks": 8061,
+  "pyLines": 168040,
+  "checks": 8178,
   "workers": 8
  },
  "log": {
@@ -157,6 +157,20 @@
    "url": "https://github.com/MolnarMario/ai-hive/blob/main/CHANGELOG.md"
   },
   "entries": [
+   {
+    "version": "0.90.1",
+    "date": "2027-01-01",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>Tell the Planner in its chat what you want and it begins the plan there.\nBefore, it sent you to New plan first. Everything you ask for goes into one\nplan unless you want a separate one.</li>\n<li>A Claude Planner from before this update knows it too, in the same\nconversation, once AI Hive has restarted.</li>\n</ul>"
+   },
+   {
+    "version": "0.90.0",
+    "date": "2027-01-01",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>The Planner gets its draft checked by itself. Once you confirm the draft in\nits chat, your Collaborators read it side by side, and only what is yours to\ndecide comes back to you, in one go and with a recommendation. A second round\nlooks only at what changed.</li>\n<li>The finished plan shows up in Plans on its own, as a formatted page. Confirm\nplan, then Start implementation: there is no file to look for. Import and\nValidate moved into More.</li>\n<li>Models in the Plans window picks who builds and who reviews, for all tasks at\nonce or one by one. New plans build with Claude Opus 5.6 and review with\nGPT-6.3-Astra, both at high effort. When your logins lack one, you are asked.</li>\n<li>Plans have fewer stages. Work waits for a later stage only when it needs\nsomething from an earlier one, and tasks in the same files run side by side.</li>\n<li>The Planner's card has a Collaborators button where other cards have\nReviewers.</li>\n<li>Before a ship, an integrator whose conversation is large and no longer cached\nstarts a new one, which costs less. You can still resume the old one.</li>\n<li>Ctrl+A in a Claude or Codex card selects the whole prompt, also when it has\nblank lines. Before, it took only the line you were on. Backspace, typing over\nthe highlight, Schedule and undo cover the whole prompt too.</li>\n<li>A click in a prompt with several paragraphs puts the cursor where you clicked.</li>\n</ul>"
+   },
    {
     "version": "0.89.0",
     "date": "2026-12-29",
