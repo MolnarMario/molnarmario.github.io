@@ -4,39 +4,39 @@
  "url": "https://github.com/MolnarMario/ai-hive",
  "branch": "main",
  "created": "2026-07-05",
- "pushed": "2027-01-01",
- "commits": 1925,
+ "pushed": "2027-01-02",
+ "commits": 2008,
  "firstCommit": "2026-07-05",
  "lastCommit": {
-  "sha": "990074c",
-  "date": "2027-01-01",
-  "subject": "Merge pull request #188 from MolnarMario/integrate/2027-01-01-planner-chat"
+  "sha": "ac0c60d",
+  "date": "2027-01-02",
+  "subject": "Merge pull request #194 from MolnarMario/integrate/2027-01-02-four-lanes"
  },
  "recent": [
   {
-   "sha": "cad7819",
-   "date": "2027-01-01",
-   "subject": "README: 8178 checks"
+   "sha": "e1aeb4a",
+   "date": "2027-01-02",
+   "subject": "Codex cut-off test: every rewrite of its conversation file gets its own time"
   },
   {
-   "sha": "365c1ba",
-   "date": "2027-01-01",
-   "subject": "Fix from the fifth integration review: a run is noted on its draft"
+   "sha": "57cda6f",
+   "date": "2027-01-02",
+   "subject": "Test runner: a test's time limit counts from when its worker is ready"
   },
   {
-   "sha": "9652fe5",
-   "date": "2027-01-01",
-   "subject": "Fix from the fourth integration review: opening another final plan"
+   "sha": "f777aed",
+   "date": "2027-01-02",
+   "subject": "After Auto-ship: a plain terminal's scheduled command keeps the PC on too"
   },
   {
-   "sha": "430db53",
-   "date": "2027-01-01",
-   "subject": "Fix from the third integration review: which plan is the running one"
+   "sha": "cb81830",
+   "date": "2027-01-02",
+   "subject": "Fixes from the integration review: work due soon, a spent integrator"
   },
   {
-   "sha": "d95bf4b",
-   "date": "2027-01-01",
-   "subject": "Fixes from the second integration review: two plans in one chat"
+   "sha": "198737d",
+   "date": "2027-01-02",
+   "subject": "Version 0.95.0: after Auto-ship, any CLI as integrator, Tests window"
   }
  ],
  "weeks": [
@@ -142,11 +142,11 @@
   ],
   [
    "2026-12-28",
-   113
+   196
   ]
  ],
  "facts": {
-  "pyLines": 168040,
+  "pyLines": 178077,
   "checks": 8178,
   "workers": 8
  },
@@ -157,6 +157,48 @@
    "url": "https://github.com/MolnarMario/ai-hive/blob/main/CHANGELOG.md"
   },
   "entries": [
+   {
+    "version": "0.95.0",
+    "date": "2027-01-02",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>\n<strong>Sleep or shut down after Auto-ship.</strong> In the Auto-ship dialog, pick what\nthe PC does once everything is merged and no agent is working: sleep,\nhibernate, log off or shut down. A 60 second countdown with a Cancel button\ncomes first. It happens once, and closing AI Hive forgets it.</li>\n<li>\n<strong>Any AI agent can be the integrator</strong>: Claude, Codex, Gemini, Grok or Muse.\nCodex also works with Auto-ship, stages and plans. Gemini, Grok and Muse ship\nonly when you click <strong>Ship finished lanes</strong>.</li>\n<li>\n<strong>Tests</strong> in the workspace header now opens one window with the Test PC\nswitch, where this workspace tests and what the test PC runs.</li>\n<li>\n<strong>Shorter waits.</strong> Auto-ship asks 20 seconds after the last lane is done\ninstead of a minute, the next stage starts sooner after a merge, and agents\nstopped by a usage limit continue sooner after it resets.</li>\n<li>In New Agent, <strong>Make this the default</strong> sits under its own line, apart from\nthe role.</li>\n</ul>"
+   },
+   {
+    "version": "0.94.0",
+    "date": "2027-01-02",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>\n<strong>Run tests on another PC.</strong> If you have a second Windows PC, your agents'\ntests can run there instead of slowing this one down. Turn on <strong>Test PC</strong> in\nOptions, off by default: the first time, it walks you through the setup,\nwhich is then saved. It works for any Git project, with or without GitHub.\nThis is new and has not had a long trial yet, so tell us what breaks.</li>\n<li>The <strong>GitHub tests</strong> switch in the workspace header is now a <strong>Tests</strong> menu:\nthis PC, GitHub or your test PC. Your GitHub choice is kept.</li>\n<li>If the test PC is off or asleep, the agent stops and tells you. You can\nchoose to test on this PC instead then.</li>\n<li>Fixed a crash when ticking a lane in Auto-ship's <strong>Ship in stages</strong>.</li>\n</ul>"
+   },
+   {
+    "version": "0.93.0",
+    "date": "2027-01-01",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>\n<strong>AI Hive opens right away.</strong> It no longer waits for your AI tools to check\nfor updates. Only the agents of a tool still being checked wait, and their\ncards say so. If a check takes longer than a minute, press a key on the card\nto start that tool's agents without waiting.</li>\n<li>\n<strong>Busy agents slow the window down less.</strong> Cards with a lot of output draw\nseveral times faster, and agents with long conversations need much less\nmemory.</li>\n</ul>"
+   },
+   {
+    "version": "0.92.0",
+    "date": "2027-01-01",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>\n<strong>Search conversations</strong> with Ctrl+Shift+F or the magnifier in the top bar.\nIt starts in the selected agent's conversation, and <strong>Whole workspace</strong> and\n<strong>All workspaces</strong> widen it, closed agents included. A click on a result\ngoes to the agent that has the conversation, or resumes a closed one.</li>\n<li>\n<strong>Saved prompts.</strong> Keep messages you use again and again under <strong>Prompts</strong>\nin the top bar (Ctrl+Shift+P). Give one its own shortcut to send it to the\nselected agent, or tick several agents in any workspace and send it to all\nof them. It waits instead of joining a half-typed draft or answering an open\napproval.</li>\n<li>New Agent has a <strong>Role</strong> row: start an agent as the workspace's Integrator\nor Planner right away. A role another agent has is greyed out.</li>\n<li>Deleting a workspace can take its project folder along: tick the box and the\nfolder goes to the Recycle Bin. It is off unless you tick it, and a folder\nthat another workspace uses or that holds unfinished lane work is kept.</li>\n</ul>"
+   },
+   {
+    "version": "0.91.0",
+    "date": "2027-01-01",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>New <strong>GitHub tests</strong> switch in the workspace header, off by default. With it\non, an agent's finished work is tested on GitHub's computers during its\nreview instead of on your PC, which helps when several agents test at once.\nWork whose tests failed doesn't count as done.</li>\n<li>\n<strong>GitHub tests in every workspace</strong> in Options turns it on everywhere. Turn\nit off and each workspace goes back to its own switch.</li>\n<li>It asks before it turns on, because it puts unfinished work on GitHub: on a\npublic project anyone can see it. The project needs a test workflow on\nGitHub, and the switch says so when there is none.</li>\n</ul>"
+   },
+   {
+    "version": "0.90.2",
+    "date": "2027-01-01",
+    "dated": "git",
+    "title": null,
+    "html": "<ul>\n<li>No change you will notice in the app: AI Hive's own checks now also run on\nGitHub for every pull request.</li>\n</ul>"
+   },
    {
     "version": "0.90.1",
     "date": "2027-01-01",
